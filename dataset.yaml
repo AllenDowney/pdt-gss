@@ -33,15 +33,14 @@ terms:
     quotes NORC's documentation under that permission, and NOTICE.md carries
     the notice. NORC's terms don't address redistributing the public-use data
     files, and NORC's website copyright notice asks for written consent to
-    reproduce the site's contents. pdt-gss treats the data files as shareable
-    because NORC offers them for free download, but NORC hasn't confirmed this,
-    and pdt-gss doesn't distribute them; get them from NORC.
-  data: ship
+    reproduce the site's contents, so pdt-gss doesn't distribute the data:
+    get it from NORC.
+  data: build-only
   documentation: ship
   metadata: ship
   llm_processing: allowed
   reviewed_by: Allen Downey
-  reviewed_on: "2026-11-19"
+  reviewed_on: "2026-11-28"
 naming:
   case: lower
   note: The Stata file and gssrdoc use lowercase names; NORC's PDF codebook uses uppercase.

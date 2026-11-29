@@ -527,12 +527,14 @@ def battery_groups(gdoc):
 
 def slice_group(spec, names):
     return {
-        "id": "slice-snake-case", "kind": "other", "label": "The snake_case slice",
+        "id": "slice-snake-case", "kind": "other", "label": "A starter set of commonly used variables",
         "members": [{"name": n} for n in names], "ordered": False,
         "origin": {"origin": "hand", "author": spec["author"], "date": spec["date"],
-                   "note": "Not a publisher's group: the 50 variables chosen for the snake_case spike "
-                           "(build/slice.yaml), kept identifiable because PublicDataToolkit's eval keys "
-                           "for the slice refer to them."}}
+                   "note": "Not a NORC group: 50 commonly used variables, chosen as a small set to start "
+                           "from: the year, ID, ballot, interview mode and weight; age and sex; the abortion "
+                           "items; the national spending items; racial attitudes; marijuana, homosexuality, "
+                           "capital punishment and gun laws; political views and party; and religion."}}
+# The id stays slice-snake-case: PublicDataToolkit's eval keys for this set refer to it (build/slice.yaml).
 
 
 def main():

@@ -32,7 +32,7 @@ sources:
     format: stata
     path: data/raw/gss7224_r3a.dta.gz
     releases: [7224r3a]
-    redistribution: ship
+    redistribution: build-only
     acquisition: manual
     manual_steps: >
       Download the 1972-2024 cross-sectional cumulative Stata file from
@@ -61,7 +61,7 @@ sources:
     format: stata
     path: data/raw/gss7224_r3.dta.gz
     releases: [7224r3]
-    redistribution: ship
+    redistribution: build-only
     acquisition: manual
     manual_steps: >
       NORC's download page offers only the current release. This copy was
@@ -76,7 +76,7 @@ sources:
     format: stata
     path: data/raw/gss7224_r2.dta.gz
     releases: [7224r2]
-    redistribution: ship
+    redistribution: build-only
     acquisition: manual
     manual_steps: >
       NORC's download page offers only the current release. This copy was

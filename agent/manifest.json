@@ -1,7 +1,7 @@
 {
  "pdt_version": "0.2.2",
- "inputs_sha256": "7ace1f0f73cd683c5c1c5e790fd9852b8a8c610915228050e514608eb4db1112",
- "generator_sha256": "34c2a065b5c099fb4b26e3060c523262b9140b00f607963f8da4b34b22fdc48c",
+ "inputs_sha256": "19bd2823f2b1734ea21f1f47fdf40483fb46050ee262854fbb1a39a54115c437",
+ "generator_sha256": "941b2e7c2334bd87ec316441d7ffc6b7d854db00ff80ef05ba5e8b3c0b2aab9f",
  "dataset": "gss",
  "max_tokens": 20000,
  "shards": [
@@ -26485,7 +26485,7 @@
   },
   {
    "kind": "group",
-   "title": "other: The snake_case slice",
+   "title": "other: A starter set of commonly used variables",
    "basis": "members of group slice-snake-case (origin hand) in the current release (7224r3a)",
    "full_records": [
     "metadata/releases/7224r3a/variables.jsonl"
@@ -26507,19 +26507,19 @@
      "path": "shards/group/slice-snake-case.part1.jsonl",
      "form": "jsonl",
      "variables": 38,
-     "tokens": 19543
+     "tokens": 19548
     },
     {
      "path": "shards/group/slice-snake-case.part2.jsonl",
      "form": "jsonl",
      "variables": 12,
-     "tokens": 4925
+     "tokens": 4930
     },
     {
      "path": "shards/group/slice-snake-case.txt",
      "form": "txt",
      "variables": 50,
-     "tokens": 2699
+     "tokens": 2704
     }
    ]
   },

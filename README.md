@@ -10,7 +10,7 @@ The GSS is a repeated cross-sectional survey of US adults, run by NORC at the Un
 
 ## Terms of use
 
-The GSS codebook may be used, copied, modified and distributed free of charge, provided NORC's notice is included; it is in [`NOTICE.md`](NOTICE.md). The metadata here is derived from it and from [gssrdoc](https://github.com/kjhealy/gssrdoc). The terms, as reviewed, are in [`dataset.yaml`](dataset.yaml).
+The metadata here comes from NORC's Stata data file (variable labels) and from [gssrdoc](https://github.com/kjhealy/gssrdoc) (question text and value labels, from the GSS Data Explorer). The GSS 2024 codebook may be used, copied, modified and distributed free of charge, provided NORC's notice is included; the notice is in [`NOTICE.md`](NOTICE.md). That codebook documents only the 2024 survey's variables, so the basis for quoting the rest isn't settled. The terms, as reviewed, are in [`dataset.yaml`](dataset.yaml).
 
 ## How to get the data
 

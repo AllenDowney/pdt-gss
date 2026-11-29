@@ -27,20 +27,24 @@ terms:
     to cite it (the citation is below), and to make responsible use of the data,
     software and documentation; NORC provides them as is, without warranty.
   basis: >
-    The 2024 GSS codebook (Release 3a) grants permission to use, copy, modify,
-    publish and distribute it, free of charge, if NORC's copyright and
-    permission notice is included; pdt-gss's documentation of the variables
-    quotes NORC's documentation under that permission, and NOTICE.md carries
-    the notice. NORC's terms don't address redistributing the public-use data
-    files, and NORC's website copyright notice asks for written consent to
-    reproduce the site's contents, so pdt-gss doesn't distribute the data:
-    get it from NORC.
+    pdt-gss's documentation of the variables quotes NORC's text from two
+    places: the variable labels from NORC's Stata data file, and the question
+    text and value labels from the GSS Data Explorer, through the gssrdoc R
+    package. The 2024 GSS codebook (Release 3a) grants permission to use, copy,
+    modify, publish and distribute it, free of charge, if NORC's copyright and
+    permission notice is included, and NOTICE.md carries the notice. But that
+    codebook documents only the variables in the 2024 survey, and only part of
+    pdt-gss's text appears in it. For the rest, NORC's terms don't say whether
+    it may be quoted, and NORC's website copyright notice asks for written
+    consent to reproduce the site's contents, so whether pdt-gss may share it
+    is not settled. NORC's terms don't address redistributing the public-use
+    data files either, so pdt-gss doesn't distribute the data: get it from NORC.
   data: build-only
   documentation: ship
   metadata: ship
   llm_processing: allowed
   reviewed_by: Allen Downey
-  reviewed_on: "2026-11-28"
+  reviewed_on: "2026-11-29"
 naming:
   case: lower
   note: The Stata file and gssrdoc use lowercase names; NORC's PDF codebook uses uppercase.

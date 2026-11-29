@@ -1,7 +1,7 @@
 {
  "pdt_version": "0.2.2",
  "inputs_sha256": "7ace1f0f73cd683c5c1c5e790fd9852b8a8c610915228050e514608eb4db1112",
- "generator_sha256": "4566a8acb14153f252d008ec5aa05bf63d2e7f340f863895e4983d9c66e5d0ef",
+ "generator_sha256": "34c2a065b5c099fb4b26e3060c523262b9140b00f607963f8da4b34b22fdc48c",
  "dataset": "gss",
  "max_tokens": 20000,
  "shards": [

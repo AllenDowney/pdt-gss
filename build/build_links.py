@@ -111,9 +111,8 @@ def make_link(notes, entry, frm, to, relations):
         "relations": relations,
         "origin": {"origin": "publisher", "source": notes["source"],
                    "location": f"p. {entry['page']}, notes for {label}"},
-        "note": f"Years affected: {years}. NORC's fix: {fix}. Relations assigned by hand "
-                f"from the entry ({notes['author']}, {notes['transcribed_on']}; "
-                f"build/release_notes_7224.yaml).",
+        "note": f"Years affected: {years}. NORC's fix: {fix}. The relations are pdt-gss's reading of "
+                f"NORC's entry.",
     }
 
 

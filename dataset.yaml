@@ -1,14 +1,19 @@
 standard_version: "0.1"
 id: gss
 title: General Social Survey
+short_title: GSS
 kind: survey   # STANDARD.md §2.1: survey, administrative or portal
 publisher:
   name: NORC at the University of Chicago
+  short_name: NORC
   url: https://www.norc.org/
 url: https://gss.norc.org/
 description: >
-  A repeated cross-sectional survey of US adults, 1972 to 2024, about
-  attitudes, behaviors and attributes.
+  The General Social Survey (GSS) is a repeated cross-sectional survey of US
+  adults about their attitudes, behaviors and attributes, conducted by NORC at
+  the University of Chicago since 1972. From 1988 on, the sample is split
+  across ballots, so many questions were asked of only part of the sample in a
+  given year.
 citation: >
   Davern, Michael; Bautista, Rene; Freese, Jeremy; Herd, Pamela; and Morgan,
   Stephen L.; General Social Survey 1972-2024. [Machine-readable data file].
@@ -18,12 +23,19 @@ citation: >
 terms:
   url: https://gss.norc.org/terms-and-conditions.html
   summary: >
-    The 2024 Release 3a codebook grants permission to use, copy, modify, publish
-    and distribute it, provided NORC's copyright and permission notice is
-    included and distribution is free of charge (see NOTICE.md). NORC's terms
-    page asks for citation and disclaims warranty; it does not address
-    redistributing the public-use data files. Allen Downey decided the data
-    files may ship, because they are freely downloadable public-use files.
+    NORC's terms ask anyone who uses GSS data in publications or presentations
+    to cite it (the citation is below), and to make responsible use of the data,
+    software and documentation; NORC provides them as is, without warranty.
+  basis: >
+    The 2024 GSS codebook (Release 3a) grants permission to use, copy, modify,
+    publish and distribute it, free of charge, if NORC's copyright and
+    permission notice is included; pdt-gss's documentation of the variables
+    quotes NORC's documentation under that permission, and NOTICE.md carries
+    the notice. NORC's terms don't address redistributing the public-use data
+    files, and NORC's website copyright notice asks for written consent to
+    reproduce the site's contents. pdt-gss treats the data files as shareable
+    because NORC offers them for free download, but NORC hasn't confirmed this,
+    and pdt-gss doesn't distribute them; get them from NORC.
   data: ship
   documentation: ship
   metadata: ship
@@ -49,16 +61,15 @@ design:
   strata: vstrat
   psu: vpsu
   note: >
-    The weights in the data file, by name; which suits an analysis is the
-    user's choice. wtssps and wtssnrps cover 1972-2024 and 2004-2024; wtssall,
-    wtss and wtssnr end in 2018. The 2024 follow-on items have their own
-    weights (wtssps_next, wtssnrps_next). vstrat and vpsu start in 1975. Names
-    from the 7224r3a data file; chosen by Claude (PublicDataToolkit Task 26).
+    Which weight suits an analysis is your choice. wtssps and wtssnrps cover
+    1972-2024 and 2004-2024; wtssall, wtss and wtssnr end in 2018. The 2024
+    follow-on items have their own weights (wtssps_next, wtssnrps_next). The
+    variance strata (vstrat) and clusters (vpsu) start in 1975.
 releases:
   - id: 7224r3a
     label: GSS 1972-2024 Cross-Sectional Cumulative Data, Release 3a
     status: current
-    sources: [gssrdoc, gss-stata-7224r3a]
+    sources: [gssrdoc, gss-stata-7224r3a, gss-codebook-2024r3a, gss-release-notes-7224r3a, gss-whats-new-7224r3a]
   - id: 7224r3
     label: GSS 1972-2024 Cross-Sectional Cumulative Data, Release 3
     status: superseded

@@ -27,6 +27,7 @@ sources:
       documentation), used until then via CultureWar's gssrdoc_full.json.
   - id: gss-stata-7224r3a
     title: GSS 1972-2024 cumulative file, Stata, Release 3a
+    url: "https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip"
     kind: data
     format: stata
     path: data/raw/gss7224_r3a.dta.gz
@@ -42,6 +43,7 @@ sources:
     bytes: 45268562
   - id: gss-codebook-2024r3a
     title: GSS 2024 Cross-Section Codebook, Release 3a
+    url: "https://gss.norc.org/content/dam/gss/get-documentation/pdf/codebook/GSS%202024%20Codebook%20R3a.pdf"
     kind: codebook
     format: pdf
     path: data/raw/GSS 2024 Codebook R3a.pdf
@@ -86,6 +88,7 @@ sources:
     note: fetched_on is the file's date on disk; the download date isn't recorded.
   - id: gss-release-notes-7224r3a
     title: Release Notes for GSS 1972-2024 Release 3a (July 2026), with the notes for Releases 3, 2 and 1
+    url: "https://gss.norc.org/content/dam/gss/get-documentation/pdf/other/Release%20Notes%207224%20R3a.pdf"
     kind: release_notes
     format: pdf
     path: data/raw/Release Notes 7224 R3a.pdf
@@ -127,6 +130,7 @@ sources:
     bytes: 168239
   - id: gss-whats-new-7224r3a
     title: What's New in 2024 - The Latest on GSS Methodology, Release 3a
+    url: "https://gss.norc.org/content/dam/gss/get-documentation/pdf/other/GSS%202024%20-%20Whats%20New%20R3a.pdf"
     kind: release_notes
     format: pdf
     path: data/raw/GSS 2024 - Whats New R3a.pdf

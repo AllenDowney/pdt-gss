@@ -72,8 +72,10 @@ releases:
   - id: 7224r3a
     label: GSS 1972-2024 Cross-Sectional Cumulative Data, Release 3a
     status: current
+    key: [year, id]
     sources: [gssrdoc, gss-stata-7224r3a, gss-codebook-2024r3a, gss-release-notes-7224r3a, gss-whats-new-7224r3a]
   - id: 7224r3
     label: GSS 1972-2024 Cross-Sectional Cumulative Data, Release 3
     status: superseded
+    key: [year, id]
     sources: [gssrdoc, gss-stata-7224r3]

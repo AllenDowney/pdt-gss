@@ -1,7 +1,7 @@
 {
- "pdt_version": "0.2.3",
- "inputs_sha256": "19bd2823f2b1734ea21f1f47fdf40483fb46050ee262854fbb1a39a54115c437",
- "generator_sha256": "941b2e7c2334bd87ec316441d7ffc6b7d854db00ff80ef05ba5e8b3c0b2aab9f",
+ "pdt_version": "0.2.13",
+ "inputs_sha256": "2fb6e5f5ac33bee5975ff57ef9f670d0c4b1add8e561cf6d760f4889fe8b8348",
+ "generator_sha256": "617d3f0763a78f904b603b3786f9b9312b41d1c2c7ad57f805e669dedf4cde51",
  "dataset": "gss",
  "max_tokens": 20000,
  "shards": [
@@ -34,7 +34,7 @@
      "path": "shards/table/7224r3a.part2.jsonl",
      "form": "jsonl",
      "variables": 11,
-     "tokens": 18725
+     "tokens": 18726
     },
     {
      "path": "shards/table/7224r3a.part3.jsonl",
@@ -130,7 +130,7 @@
      "path": "shards/table/7224r3a.part18.jsonl",
      "form": "jsonl",
      "variables": 28,
-     "tokens": 19342
+     "tokens": 19343
     },
     {
      "path": "shards/table/7224r3a.part19.jsonl",
@@ -160,7 +160,7 @@
      "path": "shards/table/7224r3a.part23.jsonl",
      "form": "jsonl",
      "variables": 45,
-     "tokens": 19348
+     "tokens": 19349
     },
     {
      "path": "shards/table/7224r3a.part24.jsonl",
@@ -208,7 +208,7 @@
      "path": "shards/table/7224r3a.part31.jsonl",
      "form": "jsonl",
      "variables": 35,
-     "tokens": 19378
+     "tokens": 19379
     },
     {
      "path": "shards/table/7224r3a.part32.jsonl",
@@ -220,13 +220,13 @@
      "path": "shards/table/7224r3a.part33.jsonl",
      "form": "jsonl",
      "variables": 48,
-     "tokens": 19352
+     "tokens": 19353
     },
     {
      "path": "shards/table/7224r3a.part34.jsonl",
      "form": "jsonl",
      "variables": 50,
-     "tokens": 19135
+     "tokens": 19136
     },
     {
      "path": "shards/table/7224r3a.part35.jsonl",
@@ -244,7 +244,7 @@
      "path": "shards/table/7224r3a.part37.jsonl",
      "form": "jsonl",
      "variables": 47,
-     "tokens": 19345
+     "tokens": 19346
     },
     {
      "path": "shards/table/7224r3a.part38.jsonl",
@@ -268,13 +268,13 @@
      "path": "shards/table/7224r3a.part41.jsonl",
      "form": "jsonl",
      "variables": 51,
-     "tokens": 19497
+     "tokens": 19498
     },
     {
      "path": "shards/table/7224r3a.part42.jsonl",
      "form": "jsonl",
      "variables": 47,
-     "tokens": 19292
+     "tokens": 19293
     },
     {
      "path": "shards/table/7224r3a.part43.jsonl",
@@ -292,7 +292,7 @@
      "path": "shards/table/7224r3a.part45.jsonl",
      "form": "jsonl",
      "variables": 47,
-     "tokens": 19534
+     "tokens": 19535
     },
     {
      "path": "shards/table/7224r3a.part46.jsonl",
@@ -322,7 +322,7 @@
      "path": "shards/table/7224r3a.part50.jsonl",
      "form": "jsonl",
      "variables": 44,
-     "tokens": 15983
+     "tokens": 15984
     },
     {
      "path": "shards/table/7224r3a.part51.jsonl",
@@ -364,7 +364,7 @@
      "path": "shards/table/7224r3a.part57.jsonl",
      "form": "jsonl",
      "variables": 45,
-     "tokens": 19269
+     "tokens": 19270
     },
     {
      "path": "shards/table/7224r3a.part58.jsonl",
@@ -388,7 +388,7 @@
      "path": "shards/table/7224r3a.part61.jsonl",
      "form": "jsonl",
      "variables": 39,
-     "tokens": 19375
+     "tokens": 19376
     },
     {
      "path": "shards/table/7224r3a.part62.jsonl",
@@ -412,7 +412,7 @@
      "path": "shards/table/7224r3a.part65.jsonl",
      "form": "jsonl",
      "variables": 53,
-     "tokens": 19225
+     "tokens": 19226
     },
     {
      "path": "shards/table/7224r3a.part66.jsonl",
@@ -448,7 +448,7 @@
      "path": "shards/table/7224r3a.part71.jsonl",
      "form": "jsonl",
      "variables": 43,
-     "tokens": 19357
+     "tokens": 19358
     },
     {
      "path": "shards/table/7224r3a.part72.jsonl",
@@ -460,13 +460,13 @@
      "path": "shards/table/7224r3a.part73.jsonl",
      "form": "jsonl",
      "variables": 46,
-     "tokens": 19329
+     "tokens": 19330
     },
     {
      "path": "shards/table/7224r3a.part74.jsonl",
      "form": "jsonl",
      "variables": 49,
-     "tokens": 19424
+     "tokens": 19425
     },
     {
      "path": "shards/table/7224r3a.part75.jsonl",
@@ -478,7 +478,7 @@
      "path": "shards/table/7224r3a.part76.jsonl",
      "form": "jsonl",
      "variables": 50,
-     "tokens": 19408
+     "tokens": 19409
     },
     {
      "path": "shards/table/7224r3a.part77.jsonl",
@@ -496,13 +496,13 @@
      "path": "shards/table/7224r3a.part79.jsonl",
      "form": "jsonl",
      "variables": 44,
-     "tokens": 19530
+     "tokens": 19531
     },
     {
      "path": "shards/table/7224r3a.part80.jsonl",
      "form": "jsonl",
      "variables": 41,
-     "tokens": 19480
+     "tokens": 19481
     },
     {
      "path": "shards/table/7224r3a.part81.jsonl",
@@ -520,7 +520,7 @@
      "path": "shards/table/7224r3a.part83.jsonl",
      "form": "jsonl",
      "variables": 52,
-     "tokens": 19341
+     "tokens": 19342
     },
     {
      "path": "shards/table/7224r3a.part84.jsonl",
@@ -544,19 +544,19 @@
      "path": "shards/table/7224r3a.part87.jsonl",
      "form": "jsonl",
      "variables": 43,
-     "tokens": 19539
+     "tokens": 19540
     },
     {
      "path": "shards/table/7224r3a.part88.jsonl",
      "form": "jsonl",
      "variables": 50,
-     "tokens": 19270
+     "tokens": 19271
     },
     {
      "path": "shards/table/7224r3a.part89.jsonl",
      "form": "jsonl",
      "variables": 44,
-     "tokens": 19170
+     "tokens": 19171
     },
     {
      "path": "shards/table/7224r3a.part90.jsonl",
@@ -598,13 +598,13 @@
      "path": "shards/table/7224r3a.part96.jsonl",
      "form": "jsonl",
      "variables": 36,
-     "tokens": 19087
+     "tokens": 19088
     },
     {
      "path": "shards/table/7224r3a.part97.jsonl",
      "form": "jsonl",
      "variables": 45,
-     "tokens": 19424
+     "tokens": 19425
     },
     {
      "path": "shards/table/7224r3a.part98.jsonl",
@@ -646,7 +646,7 @@
      "path": "shards/table/7224r3a.part104.jsonl",
      "form": "jsonl",
      "variables": 44,
-     "tokens": 19295
+     "tokens": 19296
     },
     {
      "path": "shards/table/7224r3a.part105.jsonl",
@@ -670,7 +670,7 @@
      "path": "shards/table/7224r3a.part108.jsonl",
      "form": "jsonl",
      "variables": 56,
-     "tokens": 19158
+     "tokens": 19159
     },
     {
      "path": "shards/table/7224r3a.part109.jsonl",
@@ -682,7 +682,7 @@
      "path": "shards/table/7224r3a.part110.jsonl",
      "form": "jsonl",
      "variables": 45,
-     "tokens": 19248
+     "tokens": 19249
     },
     {
      "path": "shards/table/7224r3a.part111.jsonl",
@@ -724,25 +724,25 @@
      "path": "shards/table/7224r3a.part117.jsonl",
      "form": "jsonl",
      "variables": 41,
-     "tokens": 19212
+     "tokens": 19213
     },
     {
      "path": "shards/table/7224r3a.part118.jsonl",
      "form": "jsonl",
      "variables": 45,
-     "tokens": 19358
+     "tokens": 19359
     },
     {
      "path": "shards/table/7224r3a.part119.jsonl",
      "form": "jsonl",
      "variables": 49,
-     "tokens": 19345
+     "tokens": 19346
     },
     {
      "path": "shards/table/7224r3a.part120.jsonl",
      "form": "jsonl",
      "variables": 47,
-     "tokens": 19526
+     "tokens": 19527
     },
     {
      "path": "shards/table/7224r3a.part121.jsonl",
@@ -778,7 +778,7 @@
      "path": "shards/table/7224r3a.part126.jsonl",
      "form": "jsonl",
      "variables": 12,
-     "tokens": 18010
+     "tokens": 18011
     },
     {
      "path": "shards/table/7224r3a.part127.jsonl",
@@ -802,7 +802,7 @@
      "path": "shards/table/7224r3a.part130.jsonl",
      "form": "jsonl",
      "variables": 46,
-     "tokens": 19134
+     "tokens": 19135
     },
     {
      "path": "shards/table/7224r3a.part131.jsonl",
@@ -814,7 +814,7 @@
      "path": "shards/table/7224r3a.part132.jsonl",
      "form": "jsonl",
      "variables": 42,
-     "tokens": 19225
+     "tokens": 19226
     },
     {
      "path": "shards/table/7224r3a.part133.jsonl",
@@ -856,13 +856,13 @@
      "path": "shards/table/7224r3a.part139.jsonl",
      "form": "jsonl",
      "variables": 44,
-     "tokens": 19411
+     "tokens": 19412
     },
     {
      "path": "shards/table/7224r3a.part140.jsonl",
      "form": "jsonl",
      "variables": 37,
-     "tokens": 19530
+     "tokens": 19531
     },
     {
      "path": "shards/table/7224r3a.part141.jsonl",
@@ -874,7 +874,7 @@
      "path": "shards/table/7224r3a.part142.jsonl",
      "form": "jsonl",
      "variables": 42,
-     "tokens": 19410
+     "tokens": 19411
     },
     {
      "path": "shards/table/7224r3a.part143.jsonl",
@@ -886,7 +886,7 @@
      "path": "shards/table/7224r3a.part144.jsonl",
      "form": "jsonl",
      "variables": 19,
-     "tokens": 19044
+     "tokens": 19045
     },
     {
      "path": "shards/table/7224r3a.part145.jsonl",
@@ -928,13 +928,13 @@
      "path": "shards/table/7224r3a.part151.jsonl",
      "form": "jsonl",
      "variables": 1,
-     "tokens": 12086
+     "tokens": 12087
     },
     {
      "path": "shards/table/7224r3a.part152.jsonl",
      "form": "jsonl",
      "variables": 1,
-     "tokens": 12086
+     "tokens": 12087
     },
     {
      "path": "shards/table/7224r3a.part153.jsonl",
@@ -952,13 +952,13 @@
      "path": "shards/table/7224r3a.part155.jsonl",
      "form": "jsonl",
      "variables": 39,
-     "tokens": 19319
+     "tokens": 19320
     },
     {
      "path": "shards/table/7224r3a.part156.jsonl",
      "form": "jsonl",
      "variables": 47,
-     "tokens": 19368
+     "tokens": 19369
     },
     {
      "path": "shards/table/7224r3a.part157.jsonl",
@@ -994,7 +994,7 @@
      "path": "shards/table/7224r3a.part162.jsonl",
      "form": "jsonl",
      "variables": 56,
-     "tokens": 19307
+     "tokens": 19308
     },
     {
      "path": "shards/table/7224r3a.part163.jsonl",
@@ -1030,7 +1030,7 @@
      "path": "shards/table/7224r3a.part168.jsonl",
      "form": "jsonl",
      "variables": 48,
-     "tokens": 19490
+     "tokens": 19491
     },
     {
      "path": "shards/table/7224r3a.part169.jsonl",
@@ -1054,7 +1054,7 @@
      "path": "shards/table/7224r3a.part172.jsonl",
      "form": "jsonl",
      "variables": 55,
-     "tokens": 19318
+     "tokens": 19319
     },
     {
      "path": "shards/table/7224r3a.part173.jsonl",
@@ -1072,7 +1072,7 @@
      "path": "shards/table/7224r3a.part175.jsonl",
      "form": "jsonl",
      "variables": 13,
-     "tokens": 8011
+     "tokens": 8012
     },
     {
      "path": "shards/table/7224r3a.part1.txt",
@@ -1084,25 +1084,25 @@
      "path": "shards/table/7224r3a.part2.txt",
      "form": "txt",
      "variables": 348,
-     "tokens": 19235
+     "tokens": 19236
     },
     {
      "path": "shards/table/7224r3a.part3.txt",
      "form": "txt",
      "variables": 326,
-     "tokens": 19202
+     "tokens": 19203
     },
     {
      "path": "shards/table/7224r3a.part4.txt",
      "form": "txt",
      "variables": 359,
-     "tokens": 19210
+     "tokens": 19211
     },
     {
      "path": "shards/table/7224r3a.part5.txt",
      "form": "txt",
      "variables": 355,
-     "tokens": 19187
+     "tokens": 19188
     },
     {
      "path": "shards/table/7224r3a.part6.txt",
@@ -1120,7 +1120,7 @@
      "path": "shards/table/7224r3a.part8.txt",
      "form": "txt",
      "variables": 386,
-     "tokens": 19152
+     "tokens": 19153
     },
     {
      "path": "shards/table/7224r3a.part9.txt",
@@ -1162,7 +1162,7 @@
      "path": "shards/table/7224r3a.part15.txt",
      "form": "txt",
      "variables": 342,
-     "tokens": 19219
+     "tokens": 19220
     },
     {
      "path": "shards/table/7224r3a.part16.txt",
@@ -1192,7 +1192,7 @@
      "path": "shards/table/7224r3a.part20.txt",
      "form": "txt",
      "variables": 108,
-     "tokens": 7494
+     "tokens": 7495
     }
    ]
   },
@@ -1219,7 +1219,7 @@
      "path": "shards/table/7224r3.part1.jsonl",
      "form": "jsonl",
      "variables": 13,
-     "tokens": 19588
+     "tokens": 19589
     },
     {
      "path": "shards/table/7224r3.part2.jsonl",
@@ -1285,7 +1285,7 @@
      "path": "shards/table/7224r3.part12.jsonl",
      "form": "jsonl",
      "variables": 40,
-     "tokens": 19347
+     "tokens": 19348
     },
     {
      "path": "shards/table/7224r3.part13.jsonl",
@@ -1333,13 +1333,13 @@
      "path": "shards/table/7224r3.part20.jsonl",
      "form": "jsonl",
      "variables": 49,
-     "tokens": 19493
+     "tokens": 19494
     },
     {
      "path": "shards/table/7224r3.part21.jsonl",
      "form": "jsonl",
      "variables": 43,
-     "tokens": 19023
+     "tokens": 19024
     },
     {
      "path": "shards/table/7224r3.part22.jsonl",
@@ -1363,7 +1363,7 @@
      "path": "shards/table/7224r3.part25.jsonl",
      "form": "jsonl",
      "variables": 51,
-     "tokens": 19267
+     "tokens": 19268
     },
     {
      "path": "shards/table/7224r3.part26.jsonl",
@@ -1411,7 +1411,7 @@
      "path": "shards/table/7224r3.part33.jsonl",
      "form": "jsonl",
      "variables": 48,
-     "tokens": 19327
+     "tokens": 19328
     },
     {
      "path": "shards/table/7224r3.part34.jsonl",
@@ -1435,7 +1435,7 @@
      "path": "shards/table/7224r3.part37.jsonl",
      "form": "jsonl",
      "variables": 48,
-     "tokens": 19170
+     "tokens": 19171
     },
     {
      "path": "shards/table/7224r3.part38.jsonl",
@@ -1453,13 +1453,13 @@
      "path": "shards/table/7224r3.part40.jsonl",
      "form": "jsonl",
      "variables": 40,
-     "tokens": 19458
+     "tokens": 19459
     },
     {
      "path": "shards/table/7224r3.part41.jsonl",
      "form": "jsonl",
      "variables": 51,
-     "tokens": 19514
+     "tokens": 19515
     },
     {
      "path": "shards/table/7224r3.part42.jsonl",
@@ -1471,7 +1471,7 @@
      "path": "shards/table/7224r3.part43.jsonl",
      "form": "jsonl",
      "variables": 40,
-     "tokens": 19449
+     "tokens": 19450
     },
     {
      "path": "shards/table/7224r3.part44.jsonl",
@@ -1519,7 +1519,7 @@
      "path": "shards/table/7224r3.part51.jsonl",
      "form": "jsonl",
      "variables": 4,
-     "tokens": 16431
+     "tokens": 16432
     },
     {
      "path": "shards/table/7224r3.part52.jsonl",
@@ -1549,7 +1549,7 @@
      "path": "shards/table/7224r3.part56.jsonl",
      "form": "jsonl",
      "variables": 41,
-     "tokens": 19127
+     "tokens": 19128
     },
     {
      "path": "shards/table/7224r3.part57.jsonl",
@@ -1639,7 +1639,7 @@
      "path": "shards/table/7224r3.part71.jsonl",
      "form": "jsonl",
      "variables": 43,
-     "tokens": 19334
+     "tokens": 19335
     },
     {
      "path": "shards/table/7224r3.part72.jsonl",
@@ -1651,7 +1651,7 @@
      "path": "shards/table/7224r3.part73.jsonl",
      "form": "jsonl",
      "variables": 46,
-     "tokens": 19305
+     "tokens": 19306
     },
     {
      "path": "shards/table/7224r3.part74.jsonl",
@@ -1669,13 +1669,13 @@
      "path": "shards/table/7224r3.part76.jsonl",
      "form": "jsonl",
      "variables": 50,
-     "tokens": 19334
+     "tokens": 19335
     },
     {
      "path": "shards/table/7224r3.part77.jsonl",
      "form": "jsonl",
      "variables": 57,
-     "tokens": 19153
+     "tokens": 19154
     },
     {
      "path": "shards/table/7224r3.part78.jsonl",
@@ -1687,7 +1687,7 @@
      "path": "shards/table/7224r3.part79.jsonl",
      "form": "jsonl",
      "variables": 44,
-     "tokens": 19507
+     "tokens": 19508
     },
     {
      "path": "shards/table/7224r3.part80.jsonl",
@@ -1711,7 +1711,7 @@
      "path": "shards/table/7224r3.part83.jsonl",
      "form": "jsonl",
      "variables": 52,
-     "tokens": 19314
+     "tokens": 19315
     },
     {
      "path": "shards/table/7224r3.part84.jsonl",
@@ -1741,13 +1741,13 @@
      "path": "shards/table/7224r3.part88.jsonl",
      "form": "jsonl",
      "variables": 50,
-     "tokens": 19244
+     "tokens": 19245
     },
     {
      "path": "shards/table/7224r3.part89.jsonl",
      "form": "jsonl",
      "variables": 44,
-     "tokens": 19147
+     "tokens": 19148
     },
     {
      "path": "shards/table/7224r3.part90.jsonl",
@@ -1795,7 +1795,7 @@
      "path": "shards/table/7224r3.part97.jsonl",
      "form": "jsonl",
      "variables": 46,
-     "tokens": 19540
+     "tokens": 19541
     },
     {
      "path": "shards/table/7224r3.part98.jsonl",
@@ -1807,7 +1807,7 @@
      "path": "shards/table/7224r3.part99.jsonl",
      "form": "jsonl",
      "variables": 51,
-     "tokens": 19210
+     "tokens": 19211
     },
     {
      "path": "shards/table/7224r3.part100.jsonl",
@@ -1843,7 +1843,7 @@
      "path": "shards/table/7224r3.part105.jsonl",
      "form": "jsonl",
      "variables": 49,
-     "tokens": 19527
+     "tokens": 19528
     },
     {
      "path": "shards/table/7224r3.part106.jsonl",
@@ -1867,7 +1867,7 @@
      "path": "shards/table/7224r3.part109.jsonl",
      "form": "jsonl",
      "variables": 43,
-     "tokens": 19290
+     "tokens": 19291
     },
     {
      "path": "shards/table/7224r3.part110.jsonl",
@@ -1933,7 +1933,7 @@
      "path": "shards/table/7224r3.part120.jsonl",
      "form": "jsonl",
      "variables": 46,
-     "tokens": 19215
+     "tokens": 19216
     },
     {
      "path": "shards/table/7224r3.part121.jsonl",
@@ -1969,7 +1969,7 @@
      "path": "shards/table/7224r3.part126.jsonl",
      "form": "jsonl",
      "variables": 11,
-     "tokens": 19558
+     "tokens": 19559
     },
     {
      "path": "shards/table/7224r3.part127.jsonl",
@@ -2029,13 +2029,13 @@
      "path": "shards/table/7224r3.part136.jsonl",
      "form": "jsonl",
      "variables": 44,
-     "tokens": 19178
+     "tokens": 19179
     },
     {
      "path": "shards/table/7224r3.part137.jsonl",
      "form": "jsonl",
      "variables": 40,
-     "tokens": 19450
+     "tokens": 19451
     },
     {
      "path": "shards/table/7224r3.part138.jsonl",
@@ -2053,7 +2053,7 @@
      "path": "shards/table/7224r3.part140.jsonl",
      "form": "jsonl",
      "variables": 34,
-     "tokens": 19045
+     "tokens": 19046
     },
     {
      "path": "shards/table/7224r3.part141.jsonl",
@@ -2065,7 +2065,7 @@
      "path": "shards/table/7224r3.part142.jsonl",
      "form": "jsonl",
      "variables": 43,
-     "tokens": 19503
+     "tokens": 19504
     },
     {
      "path": "shards/table/7224r3.part143.jsonl",
@@ -2131,13 +2131,13 @@
      "path": "shards/table/7224r3.part153.jsonl",
      "form": "jsonl",
      "variables": 28,
-     "tokens": 19580
+     "tokens": 19581
     },
     {
      "path": "shards/table/7224r3.part154.jsonl",
      "form": "jsonl",
      "variables": 39,
-     "tokens": 19411
+     "tokens": 19412
     },
     {
      "path": "shards/table/7224r3.part155.jsonl",
@@ -2167,13 +2167,13 @@
      "path": "shards/table/7224r3.part159.jsonl",
      "form": "jsonl",
      "variables": 56,
-     "tokens": 19321
+     "tokens": 19322
     },
     {
      "path": "shards/table/7224r3.part160.jsonl",
      "form": "jsonl",
      "variables": 53,
-     "tokens": 19364
+     "tokens": 19365
     },
     {
      "path": "shards/table/7224r3.part161.jsonl",
@@ -2185,7 +2185,7 @@
      "path": "shards/table/7224r3.part162.jsonl",
      "form": "jsonl",
      "variables": 51,
-     "tokens": 19362
+     "tokens": 19363
     },
     {
      "path": "shards/table/7224r3.part163.jsonl",
@@ -2275,7 +2275,7 @@
      "path": "shards/table/7224r3.part3.txt",
      "form": "txt",
      "variables": 329,
-     "tokens": 19224
+     "tokens": 19225
     },
     {
      "path": "shards/table/7224r3.part4.txt",
@@ -2305,13 +2305,13 @@
      "path": "shards/table/7224r3.part8.txt",
      "form": "txt",
      "variables": 388,
-     "tokens": 19156
+     "tokens": 19157
     },
     {
      "path": "shards/table/7224r3.part9.txt",
      "form": "txt",
      "variables": 366,
-     "tokens": 19183
+     "tokens": 19184
     },
     {
      "path": "shards/table/7224r3.part10.txt",
@@ -2353,19 +2353,19 @@
      "path": "shards/table/7224r3.part16.txt",
      "form": "txt",
      "variables": 346,
-     "tokens": 19202
+     "tokens": 19203
     },
     {
      "path": "shards/table/7224r3.part17.txt",
      "form": "txt",
      "variables": 355,
-     "tokens": 19189
+     "tokens": 19190
     },
     {
      "path": "shards/table/7224r3.part18.txt",
      "form": "txt",
      "variables": 364,
-     "tokens": 19136
+     "tokens": 19137
     },
     {
      "path": "shards/table/7224r3.part19.txt",
@@ -2485,7 +2485,7 @@
      "path": "shards/group/battery-abdefctw.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 287
+     "tokens": 288
     }
    ]
   },
@@ -2593,7 +2593,7 @@
      "path": "shards/group/battery-abpro1.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 247
+     "tokens": 248
     }
    ]
   },
@@ -2731,7 +2731,7 @@
      "path": "shards/group/battery-acqreps.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1362
+     "tokens": 1363
     },
     {
      "path": "shards/group/battery-acqreps.txt",
@@ -2839,7 +2839,7 @@
      "path": "shards/group/battery-actfrat.jsonl",
      "form": "jsonl",
      "variables": 16,
-     "tokens": 6281
+     "tokens": 6282
     },
     {
      "path": "shards/group/battery-actfrat.txt",
@@ -2881,7 +2881,7 @@
      "path": "shards/group/battery-advsp.txt",
      "form": "txt",
      "variables": 12,
-     "tokens": 675
+     "tokens": 676
     }
    ]
   },
@@ -2917,7 +2917,7 @@
      "path": "shards/group/battery-afterlif.txt",
      "form": "txt",
      "variables": 5,
-     "tokens": 346
+     "tokens": 347
     }
    ]
   },
@@ -2983,7 +2983,7 @@
      "path": "shards/group/battery-agewed.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1327
+     "tokens": 1328
     },
     {
      "path": "shards/group/battery-agewed.txt",
@@ -3019,7 +3019,7 @@
      "path": "shards/group/battery-aidneedy.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1749
+     "tokens": 1750
     },
     {
      "path": "shards/group/battery-aidneedy.txt",
@@ -3127,7 +3127,7 @@
      "path": "shards/group/battery-alienat1.jsonl",
      "form": "jsonl",
      "variables": 6,
-     "tokens": 2529
+     "tokens": 2530
     },
     {
      "path": "shards/group/battery-alienat1.txt",
@@ -3163,7 +3163,7 @@
      "path": "shards/group/battery-alike1.jsonl",
      "form": "jsonl",
      "variables": 8,
-     "tokens": 4212
+     "tokens": 4213
     },
     {
      "path": "shards/group/battery-alike1.txt",
@@ -3199,7 +3199,7 @@
      "path": "shards/group/battery-ambornin.jsonl",
      "form": "jsonl",
      "variables": 7,
-     "tokens": 3442
+     "tokens": 3443
     },
     {
      "path": "shards/group/battery-ambornin.txt",
@@ -3379,13 +3379,13 @@
      "path": "shards/group/battery-anomia7.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1282
+     "tokens": 1283
     },
     {
      "path": "shards/group/battery-anomia7.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 337
+     "tokens": 338
     }
    ]
   },
@@ -3529,7 +3529,7 @@
      "path": "shards/group/battery-askfinan.txt",
      "form": "txt",
      "variables": 10,
-     "tokens": 585
+     "tokens": 586
     }
    ]
   },
@@ -3637,7 +3637,7 @@
      "path": "shards/group/battery-attsprts.txt",
      "form": "txt",
      "variables": 17,
-     "tokens": 1090
+     "tokens": 1091
     }
    ]
   },
@@ -3727,13 +3727,13 @@
      "path": "shards/group/battery-balpos.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 1232
+     "tokens": 1233
     },
     {
      "path": "shards/group/battery-balpos.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 303
+     "tokens": 304
     }
    ]
   },
@@ -3763,13 +3763,13 @@
      "path": "shards/group/battery-beltup.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1189
+     "tokens": 1190
     },
     {
      "path": "shards/group/battery-beltup.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 263
+     "tokens": 264
     }
    ]
   },
@@ -3835,7 +3835,7 @@
      "path": "shards/group/battery-bigband.jsonl",
      "form": "jsonl",
      "variables": 18,
-     "tokens": 9889
+     "tokens": 9890
     },
     {
      "path": "shards/group/battery-bigband.txt",
@@ -3871,7 +3871,7 @@
      "path": "shards/group/battery-blkzone.jsonl",
      "form": "jsonl",
      "variables": 4,
-     "tokens": 2409
+     "tokens": 2410
     },
     {
      "path": "shards/group/battery-blkzone.txt",
@@ -3979,7 +3979,7 @@
      "path": "shards/group/battery-bosswrks.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 990
+     "tokens": 991
     },
     {
      "path": "shards/group/battery-bosswrks.txt",
@@ -4021,7 +4021,7 @@
      "path": "shards/group/battery-boycott.txt",
      "form": "txt",
      "variables": 7,
-     "tokens": 494
+     "tokens": 495
     }
    ]
   },
@@ -4051,7 +4051,7 @@
      "path": "shards/group/battery-boyorgrl.jsonl",
      "form": "jsonl",
      "variables": 10,
-     "tokens": 5394
+     "tokens": 5395
     },
     {
      "path": "shards/group/battery-boyorgrl.txt",
@@ -4159,7 +4159,7 @@
      "path": "shards/group/battery-buybed.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2810
+     "tokens": 2811
     },
     {
      "path": "shards/group/battery-buybed.txt",
@@ -4237,7 +4237,7 @@
      "path": "shards/group/battery-caninf1.txt",
      "form": "txt",
      "variables": 14,
-     "tokens": 921
+     "tokens": 922
     }
    ]
   },
@@ -4339,7 +4339,7 @@
      "path": "shards/group/battery-carsgen.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1527
+     "tokens": 1528
     },
     {
      "path": "shards/group/battery-carsgen.txt",
@@ -4417,7 +4417,7 @@
      "path": "shards/group/battery-changed1.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 262
+     "tokens": 263
     }
    ]
   },
@@ -4453,7 +4453,7 @@
      "path": "shards/group/battery-charactr.txt",
      "form": "txt",
      "variables": 6,
-     "tokens": 532
+     "tokens": 533
     }
    ]
   },
@@ -4483,7 +4483,7 @@
      "path": "shards/group/battery-chathr.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 1057
+     "tokens": 1058
     },
     {
      "path": "shards/group/battery-chathr.txt",
@@ -4555,7 +4555,7 @@
      "path": "shards/group/battery-chldeduc.jsonl",
      "form": "jsonl",
      "variables": 9,
-     "tokens": 4145
+     "tokens": 4146
     },
     {
      "path": "shards/group/battery-chldeduc.txt",
@@ -4669,7 +4669,7 @@
      "path": "shards/group/battery-cidesex.txt",
      "form": "txt",
      "variables": 12,
-     "tokens": 719
+     "tokens": 720
     }
    ]
   },
@@ -4777,7 +4777,7 @@
      "path": "shards/group/battery-coden.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 269
+     "tokens": 270
     }
    ]
   },
@@ -4879,7 +4879,7 @@
      "path": "shards/group/battery-commute.jsonl",
      "form": "jsonl",
      "variables": 6,
-     "tokens": 7651
+     "tokens": 7652
     },
     {
      "path": "shards/group/battery-commute.txt",
@@ -4915,7 +4915,7 @@
      "path": "shards/group/battery-compfin.jsonl",
      "form": "jsonl",
      "variables": 8,
-     "tokens": 4604
+     "tokens": 4605
     },
     {
      "path": "shards/group/battery-compfin.txt",
@@ -4957,7 +4957,7 @@
      "path": "shards/group/battery-comsteal.txt",
      "form": "txt",
      "variables": 6,
-     "tokens": 475
+     "tokens": 476
     }
    ]
   },
@@ -5023,7 +5023,7 @@
      "path": "shards/group/battery-concong.jsonl",
      "form": "jsonl",
      "variables": 6,
-     "tokens": 2574
+     "tokens": 2575
     },
     {
      "path": "shards/group/battery-concong.txt",
@@ -5059,7 +5059,7 @@
      "path": "shards/group/battery-confinan.jsonl",
      "form": "jsonl",
      "variables": 13,
-     "tokens": 6296
+     "tokens": 6297
     },
     {
      "path": "shards/group/battery-confinan.txt",
@@ -5239,7 +5239,7 @@
      "path": "shards/group/battery-conwlth.jsonl",
      "form": "jsonl",
      "variables": 7,
-     "tokens": 3342
+     "tokens": 3343
     },
     {
      "path": "shards/group/battery-conwlth.txt",
@@ -5317,7 +5317,7 @@
      "path": "shards/group/battery-crimtail.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 345
+     "tokens": 346
     }
    ]
   },
@@ -5677,7 +5677,7 @@
      "path": "shards/group/battery-denom16.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 298
+     "tokens": 299
     }
    ]
   },
@@ -5743,13 +5743,13 @@
      "path": "shards/group/battery-discwhy1.jsonl",
      "form": "jsonl",
      "variables": 6,
-     "tokens": 3677
+     "tokens": 3678
     },
     {
      "path": "shards/group/battery-discwhy1.txt",
      "form": "txt",
      "variables": 6,
-     "tokens": 546
+     "tokens": 547
     }
    ]
   },
@@ -5857,7 +5857,7 @@
      "path": "shards/group/battery-docaskme.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 307
+     "tokens": 308
     }
    ]
   },
@@ -5995,7 +5995,7 @@
      "path": "shards/group/battery-downqol.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2811
+     "tokens": 2812
     },
     {
      "path": "shards/group/battery-downqol.txt",
@@ -6037,7 +6037,7 @@
      "path": "shards/group/battery-draftcol.txt",
      "form": "txt",
      "variables": 6,
-     "tokens": 413
+     "tokens": 414
     }
    ]
   },
@@ -6253,7 +6253,7 @@
      "path": "shards/group/battery-ecomhro.txt",
      "form": "txt",
      "variables": 10,
-     "tokens": 699
+     "tokens": 700
     }
    ]
   },
@@ -6319,7 +6319,7 @@
      "path": "shards/group/battery-emotqol.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2620
+     "tokens": 2621
     },
     {
      "path": "shards/group/battery-emotqol.txt",
@@ -6355,7 +6355,7 @@
      "path": "shards/group/battery-empathy1.jsonl",
      "form": "jsonl",
      "variables": 7,
-     "tokens": 3931
+     "tokens": 3932
     },
     {
      "path": "shards/group/battery-empathy1.txt",
@@ -6433,7 +6433,7 @@
      "path": "shards/group/battery-emsent.txt",
      "form": "txt",
      "variables": 11,
-     "tokens": 761
+     "tokens": 762
     }
    ]
   },
@@ -6463,7 +6463,7 @@
      "path": "shards/group/battery-engbstnk.jsonl",
      "form": "jsonl",
      "variables": 4,
-     "tokens": 2286
+     "tokens": 2287
     },
     {
      "path": "shards/group/battery-engbstnk.txt",
@@ -6499,7 +6499,7 @@
      "path": "shards/group/battery-equal1.jsonl",
      "form": "jsonl",
      "variables": 8,
-     "tokens": 3718
+     "tokens": 3719
     },
     {
      "path": "shards/group/battery-equal1.txt",
@@ -6541,7 +6541,7 @@
      "path": "shards/group/battery-erameans.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 322
+     "tokens": 323
     }
    ]
   },
@@ -6571,13 +6571,13 @@
      "path": "shards/group/battery-erawhy1.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1234
+     "tokens": 1235
     },
     {
      "path": "shards/group/battery-erawhy1.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 250
+     "tokens": 251
     }
    ]
   },
@@ -6643,7 +6643,7 @@
      "path": "shards/group/battery-ethignor.jsonl",
      "form": "jsonl",
      "variables": 4,
-     "tokens": 2103
+     "tokens": 2104
     },
     {
      "path": "shards/group/battery-ethignor.txt",
@@ -6715,7 +6715,7 @@
      "path": "shards/group/battery-expchng1.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1351
+     "tokens": 1352
     },
     {
      "path": "shards/group/battery-expchng1.txt",
@@ -6829,7 +6829,7 @@
      "path": "shards/group/battery-faith1.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 316
+     "tokens": 317
     }
    ]
   },
@@ -6895,7 +6895,7 @@
      "path": "shards/group/battery-famwhts.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2922
+     "tokens": 2923
     },
     {
      "path": "shards/group/battery-famwhts.txt",
@@ -6931,13 +6931,13 @@
      "path": "shards/group/battery-fechld.jsonl",
      "form": "jsonl",
      "variables": 4,
-     "tokens": 2078
+     "tokens": 2079
     },
     {
      "path": "shards/group/battery-fechld.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 441
+     "tokens": 442
     }
    ]
   },
@@ -6973,7 +6973,7 @@
      "path": "shards/group/battery-feelgod.txt",
      "form": "txt",
      "variables": 6,
-     "tokens": 436
+     "tokens": 437
     }
    ]
   },
@@ -7039,7 +7039,7 @@
      "path": "shards/group/battery-fekids1.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2932
+     "tokens": 2933
     },
     {
      "path": "shards/group/battery-fekids1.txt",
@@ -7081,7 +7081,7 @@
      "path": "shards/group/battery-feless1.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 357
+     "tokens": 358
     }
    ]
   },
@@ -7147,7 +7147,7 @@
      "path": "shards/group/battery-fewtrsty.jsonl",
      "form": "jsonl",
      "variables": 20,
-     "tokens": 8813
+     "tokens": 8814
     },
     {
      "path": "shards/group/battery-fewtrsty.txt",
@@ -7183,13 +7183,13 @@
      "path": "shards/group/battery-fightair.jsonl",
      "form": "jsonl",
      "variables": 9,
-     "tokens": 3838
+     "tokens": 3839
     },
     {
      "path": "shards/group/battery-fightair.txt",
      "form": "txt",
      "variables": 9,
-     "tokens": 507
+     "tokens": 508
     }
    ]
   },
@@ -7219,7 +7219,7 @@
      "path": "shards/group/battery-fin30.jsonl",
      "form": "jsonl",
      "variables": 21,
-     "tokens": 8236
+     "tokens": 8237
     },
     {
      "path": "shards/group/battery-fin30.txt",
@@ -7297,7 +7297,7 @@
      "path": "shards/group/battery-flextime.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 248
+     "tokens": 249
     }
    ]
   },
@@ -7327,7 +7327,7 @@
      "path": "shards/group/battery-fndjob1.jsonl",
      "form": "jsonl",
      "variables": 9,
-     "tokens": 4247
+     "tokens": 4248
     },
     {
      "path": "shards/group/battery-fndjob1.txt",
@@ -7363,13 +7363,13 @@
      "path": "shards/group/battery-forgive1.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1390
+     "tokens": 1391
     },
     {
      "path": "shards/group/battery-forgive1.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 281
+     "tokens": 282
     }
    ]
   },
@@ -7405,7 +7405,7 @@
      "path": "shards/group/battery-frdcreat.txt",
      "form": "txt",
      "variables": 7,
-     "tokens": 418
+     "tokens": 419
     }
    ]
   },
@@ -7471,7 +7471,7 @@
      "path": "shards/group/battery-freeexp1.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 2128
+     "tokens": 2129
     },
     {
      "path": "shards/group/battery-freeexp1.txt",
@@ -7615,13 +7615,13 @@
      "path": "shards/group/battery-frndsex.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2001
+     "tokens": 2002
     },
     {
      "path": "shards/group/battery-frndsex.txt",
      "form": "txt",
      "variables": 5,
-     "tokens": 394
+     "tokens": 395
     }
    ]
   },
@@ -7651,7 +7651,7 @@
      "path": "shards/group/battery-frstmet1.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2136
+     "tokens": 2137
     },
     {
      "path": "shards/group/battery-frstmet1.txt",
@@ -7687,13 +7687,13 @@
      "path": "shards/group/battery-futrup.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 900
+     "tokens": 901
     },
     {
      "path": "shards/group/battery-futrup.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 244
+     "tokens": 245
     }
    ]
   },
@@ -7723,7 +7723,7 @@
      "path": "shards/group/battery-genedef1.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 2771
+     "tokens": 2772
     },
     {
      "path": "shards/group/battery-genedef1.txt",
@@ -7765,7 +7765,7 @@
      "path": "shards/group/battery-givblood.txt",
      "form": "txt",
      "variables": 11,
-     "tokens": 855
+     "tokens": 856
     }
    ]
   },
@@ -7831,13 +7831,13 @@
      "path": "shards/group/battery-givhlth.jsonl",
      "form": "jsonl",
      "variables": 15,
-     "tokens": 8883
+     "tokens": 8884
     },
     {
      "path": "shards/group/battery-givhlth.txt",
      "form": "txt",
      "variables": 15,
-     "tokens": 783
+     "tokens": 784
     }
    ]
   },
@@ -7867,7 +7867,7 @@
      "path": "shards/group/battery-givmason.jsonl",
      "form": "jsonl",
      "variables": 15,
-     "tokens": 7738
+     "tokens": 7739
     },
     {
      "path": "shards/group/battery-givmason.txt",
@@ -7939,13 +7939,13 @@
      "path": "shards/group/battery-gochurch.jsonl",
      "form": "jsonl",
      "variables": 4,
-     "tokens": 2047
+     "tokens": 2048
     },
     {
      "path": "shards/group/battery-gochurch.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 383
+     "tokens": 384
     }
    ]
   },
@@ -8047,13 +8047,13 @@
      "path": "shards/group/battery-godsells.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 1089
+     "tokens": 1090
     },
     {
      "path": "shards/group/battery-godsells.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 256
+     "tokens": 257
     }
    ]
   },
@@ -8125,7 +8125,7 @@
      "path": "shards/group/battery-grnintl.txt",
      "form": "txt",
      "variables": 11,
-     "tokens": 902
+     "tokens": 903
     }
    ]
   },
@@ -8227,7 +8227,7 @@
      "path": "shards/group/battery-grntest2.jsonl",
      "form": "jsonl",
      "variables": 6,
-     "tokens": 2916
+     "tokens": 2917
     },
     {
      "path": "shards/group/battery-grntest2.txt",
@@ -8335,7 +8335,7 @@
      "path": "shards/group/battery-grppol.jsonl",
      "form": "jsonl",
      "variables": 7,
-     "tokens": 3717
+     "tokens": 3718
     },
     {
      "path": "shards/group/battery-grppol.txt",
@@ -8371,7 +8371,7 @@
      "path": "shards/group/battery-gunage.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 897
+     "tokens": 898
     },
     {
      "path": "shards/group/battery-gunage.txt",
@@ -8521,7 +8521,7 @@
      "path": "shards/group/battery-helphlth.txt",
      "form": "txt",
      "variables": 6,
-     "tokens": 432
+     "tokens": 433
     }
    ]
   },
@@ -8731,7 +8731,7 @@
      "path": "shards/group/battery-hlpminr.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 1429
+     "tokens": 1430
     },
     {
      "path": "shards/group/battery-hlpminr.txt",
@@ -8773,7 +8773,7 @@
      "path": "shards/group/battery-hlth1.part2.jsonl",
      "form": "jsonl",
      "variables": 19,
-     "tokens": 10206
+     "tokens": 10207
     },
     {
      "path": "shards/group/battery-hlth1.txt",
@@ -9031,7 +9031,7 @@
      "path": "shards/group/battery-hrshlth.txt",
      "form": "txt",
      "variables": 15,
-     "tokens": 771
+     "tokens": 772
     }
    ]
   },
@@ -9061,7 +9061,7 @@
      "path": "shards/group/battery-hsbasics.jsonl",
      "form": "jsonl",
      "variables": 9,
-     "tokens": 3942
+     "tokens": 3943
     },
     {
      "path": "shards/group/battery-hsbasics.txt",
@@ -9205,7 +9205,7 @@
      "path": "shards/group/battery-hubbywk1.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1455
+     "tokens": 1456
     },
     {
      "path": "shards/group/battery-hubbywk1.txt",
@@ -9247,7 +9247,7 @@
      "path": "shards/group/battery-hyperten.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 342
+     "tokens": 343
     }
    ]
   },
@@ -9283,7 +9283,7 @@
      "path": "shards/group/battery-icesheet.txt",
      "form": "txt",
      "variables": 5,
-     "tokens": 504
+     "tokens": 505
     }
    ]
   },
@@ -9313,7 +9313,7 @@
      "path": "shards/group/battery-idols.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1390
+     "tokens": 1391
     },
     {
      "path": "shards/group/battery-idols.txt",
@@ -9427,7 +9427,7 @@
      "path": "shards/group/battery-immcrmup.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 290
+     "tokens": 291
     }
    ]
   },
@@ -9535,7 +9535,7 @@
      "path": "shards/group/battery-immpush.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 274
+     "tokens": 275
     }
    ]
   },
@@ -9607,7 +9607,7 @@
      "path": "shards/group/battery-impwork.txt",
      "form": "txt",
      "variables": 6,
-     "tokens": 353
+     "tokens": 354
     }
    ]
   },
@@ -9643,7 +9643,7 @@
      "path": "shards/group/battery-incgap.txt",
      "form": "txt",
      "variables": 16,
-     "tokens": 975
+     "tokens": 976
     }
    ]
   },
@@ -9673,7 +9673,7 @@
      "path": "shards/group/battery-inequal1.jsonl",
      "form": "jsonl",
      "variables": 13,
-     "tokens": 5700
+     "tokens": 5701
     },
     {
      "path": "shards/group/battery-inequal1.txt",
@@ -9781,7 +9781,7 @@
      "path": "shards/group/battery-infobiz.jsonl",
      "form": "jsonl",
      "variables": 6,
-     "tokens": 2710
+     "tokens": 2711
     },
     {
      "path": "shards/group/battery-infobiz.txt",
@@ -9817,7 +9817,7 @@
      "path": "shards/group/battery-inperson.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2387
+     "tokens": 2388
     },
     {
      "path": "shards/group/battery-inperson.txt",
@@ -9859,7 +9859,7 @@
      "path": "shards/group/battery-intlincs.txt",
      "form": "txt",
      "variables": 7,
-     "tokens": 599
+     "tokens": 600
     }
    ]
   },
@@ -9931,7 +9931,7 @@
      "path": "shards/group/battery-jew16.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 244
+     "tokens": 245
     }
    ]
   },
@@ -10069,7 +10069,7 @@
      "path": "shards/group/battery-jobpay.jsonl",
      "form": "jsonl",
      "variables": 12,
-     "tokens": 5687
+     "tokens": 5688
     },
     {
      "path": "shards/group/battery-jobpay.txt",
@@ -10213,7 +10213,7 @@
      "path": "shards/group/battery-kdind80.jsonl",
      "form": "jsonl",
      "variables": 4,
-     "tokens": 16330
+     "tokens": 16331
     },
     {
      "path": "shards/group/battery-kdind80.txt",
@@ -10249,13 +10249,13 @@
      "path": "shards/group/battery-kdtmkid1.jsonl",
      "form": "jsonl",
      "variables": 4,
-     "tokens": 1727
+     "tokens": 1728
     },
     {
      "path": "shards/group/battery-kdtmkid1.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 302
+     "tokens": 303
     }
    ]
   },
@@ -10291,7 +10291,7 @@
      "path": "shards/group/battery-kiddrugs.txt",
      "form": "txt",
      "variables": 8,
-     "tokens": 565
+     "tokens": 566
     }
    ]
   },
@@ -10321,7 +10321,7 @@
      "path": "shards/group/battery-kidpars.jsonl",
      "form": "jsonl",
      "variables": 4,
-     "tokens": 1967
+     "tokens": 1968
     },
     {
      "path": "shards/group/battery-kidpars.txt",
@@ -10357,7 +10357,7 @@
      "path": "shards/group/battery-kidtrble.jsonl",
      "form": "jsonl",
      "variables": 16,
-     "tokens": 6835
+     "tokens": 6836
     },
     {
      "path": "shards/group/battery-kidtrble.txt",
@@ -10399,7 +10399,7 @@
      "path": "shards/group/battery-knowkid1.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 315
+     "tokens": 316
     }
    ]
   },
@@ -10471,7 +10471,7 @@
      "path": "shards/group/battery-knwwht.txt",
      "form": "txt",
      "variables": 5,
-     "tokens": 301
+     "tokens": 302
     }
    ]
   },
@@ -10501,7 +10501,7 @@
      "path": "shards/group/battery-laundry.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2304
+     "tokens": 2305
     },
     {
      "path": "shards/group/battery-laundry.txt",
@@ -10537,13 +10537,13 @@
      "path": "shards/group/battery-laundry1.jsonl",
      "form": "jsonl",
      "variables": 6,
-     "tokens": 2762
+     "tokens": 2763
     },
     {
      "path": "shards/group/battery-laundry1.txt",
      "form": "txt",
      "variables": 6,
-     "tokens": 445
+     "tokens": 446
     }
    ]
   },
@@ -10651,7 +10651,7 @@
      "path": "shards/group/battery-learnnew.txt",
      "form": "txt",
      "variables": 18,
-     "tokens": 1188
+     "tokens": 1189
     }
    ]
   },
@@ -10753,7 +10753,7 @@
      "path": "shards/group/battery-lietest.jsonl",
      "form": "jsonl",
      "variables": 6,
-     "tokens": 3549
+     "tokens": 3550
     },
     {
      "path": "shards/group/battery-lietest.txt",
@@ -10795,7 +10795,7 @@
      "path": "shards/group/battery-livejews.txt",
      "form": "txt",
      "variables": 7,
-     "tokens": 559
+     "tokens": 560
     }
    ]
   },
@@ -10867,7 +10867,7 @@
      "path": "shards/group/battery-madat1.txt",
      "form": "txt",
      "variables": 22,
-     "tokens": 1020
+     "tokens": 1021
     }
    ]
   },
@@ -10903,13 +10903,13 @@
      "path": "shards/group/battery-maind10.part2.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 17787
+     "tokens": 17788
     },
     {
      "path": "shards/group/battery-maind10.txt",
      "form": "txt",
      "variables": 6,
-     "tokens": 526
+     "tokens": 527
     }
    ]
   },
@@ -10939,7 +10939,7 @@
      "path": "shards/group/battery-manbook.jsonl",
      "form": "jsonl",
      "variables": 7,
-     "tokens": 3381
+     "tokens": 3382
     },
     {
      "path": "shards/group/battery-manbook.txt",
@@ -11119,7 +11119,7 @@
      "path": "shards/group/battery-mawkbaby.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1302
+     "tokens": 1303
     },
     {
      "path": "shards/group/battery-mawkbaby.txt",
@@ -11227,7 +11227,7 @@
      "path": "shards/group/battery-medinfgm.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1714
+     "tokens": 1715
     },
     {
      "path": "shards/group/battery-medinfgm.txt",
@@ -11263,7 +11263,7 @@
      "path": "shards/group/battery-medinfsc.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1584
+     "tokens": 1585
     },
     {
      "path": "shards/group/battery-medinfsc.txt",
@@ -11485,7 +11485,7 @@
      "path": "shards/group/battery-mhchrctr.txt",
      "form": "txt",
      "variables": 10,
-     "tokens": 578
+     "tokens": 579
     }
    ]
   },
@@ -11515,7 +11515,7 @@
      "path": "shards/group/battery-mhclsoth.jsonl",
      "form": "jsonl",
      "variables": 7,
-     "tokens": 3613
+     "tokens": 3614
     },
     {
      "path": "shards/group/battery-mhclsoth.txt",
@@ -11587,13 +11587,13 @@
      "path": "shards/group/battery-mhfright.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 1124
+     "tokens": 1125
     },
     {
      "path": "shards/group/battery-mhfright.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 296
+     "tokens": 297
     }
    ]
   },
@@ -11773,7 +11773,7 @@
      "path": "shards/group/battery-mhseedoc.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 344
+     "tokens": 345
     }
    ]
   },
@@ -11845,7 +11845,7 @@
      "path": "shards/group/battery-mnilwhy1.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 390
+     "tokens": 391
     }
    ]
   },
@@ -11983,7 +11983,7 @@
      "path": "shards/group/battery-movenei.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2254
+     "tokens": 2255
     },
     {
      "path": "shards/group/battery-movenei.txt",
@@ -12133,7 +12133,7 @@
      "path": "shards/group/battery-nanoknw1.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 320
+     "tokens": 321
     }
    ]
   },
@@ -12241,7 +12241,7 @@
      "path": "shards/group/battery-nextgen.txt",
      "form": "txt",
      "variables": 7,
-     "tokens": 668
+     "tokens": 669
     }
    ]
   },
@@ -12271,7 +12271,7 @@
      "path": "shards/group/battery-noathome.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1412
+     "tokens": 1413
     },
     {
      "path": "shards/group/battery-noathome.txt",
@@ -12385,7 +12385,7 @@
      "path": "shards/group/battery-noplan.txt",
      "form": "txt",
      "variables": 10,
-     "tokens": 636
+     "tokens": 637
     }
    ]
   },
@@ -12457,7 +12457,7 @@
      "path": "shards/group/battery-nukewar.txt",
      "form": "txt",
      "variables": 6,
-     "tokens": 423
+     "tokens": 424
     }
    ]
   },
@@ -12487,7 +12487,7 @@
      "path": "shards/group/battery-obvote.jsonl",
      "form": "jsonl",
      "variables": 10,
-     "tokens": 6723
+     "tokens": 6724
     },
     {
      "path": "shards/group/battery-obvote.txt",
@@ -12523,13 +12523,13 @@
      "path": "shards/group/battery-odds1.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 1073
+     "tokens": 1074
     },
     {
      "path": "shards/group/battery-odds1.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 298
+     "tokens": 299
     }
    ]
   },
@@ -12595,7 +12595,7 @@
      "path": "shards/group/battery-oprich.jsonl",
      "form": "jsonl",
      "variables": 13,
-     "tokens": 5180
+     "tokens": 5181
     },
     {
      "path": "shards/group/battery-oprich.txt",
@@ -12745,7 +12745,7 @@
      "path": "shards/group/battery-othchrch.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 316
+     "tokens": 317
     }
    ]
   },
@@ -12811,7 +12811,7 @@
      "path": "shards/group/battery-othshelp.jsonl",
      "form": "jsonl",
      "variables": 4,
-     "tokens": 2020
+     "tokens": 2021
     },
     {
      "path": "shards/group/battery-othshelp.txt",
@@ -12961,7 +12961,7 @@
      "path": "shards/group/battery-ownpower.txt",
      "form": "txt",
      "variables": 5,
-     "tokens": 364
+     "tokens": 365
     }
    ]
   },
@@ -12997,7 +12997,7 @@
      "path": "shards/group/battery-paind16.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 353
+     "tokens": 354
     }
    ]
   },
@@ -13135,7 +13135,7 @@
      "path": "shards/group/battery-patriot1.jsonl",
      "form": "jsonl",
      "variables": 4,
-     "tokens": 1834
+     "tokens": 1835
     },
     {
      "path": "shards/group/battery-patriot1.txt",
@@ -13171,7 +13171,7 @@
      "path": "shards/group/battery-pavisit.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1372
+     "tokens": 1373
     },
     {
      "path": "shards/group/battery-pavisit.txt",
@@ -13249,7 +13249,7 @@
      "path": "shards/group/battery-paydojob.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 341
+     "tokens": 342
     }
    ]
   },
@@ -13285,7 +13285,7 @@
      "path": "shards/group/battery-payedtrn.txt",
      "form": "txt",
      "variables": 6,
-     "tokens": 484
+     "tokens": 485
     }
    ]
   },
@@ -13321,7 +13321,7 @@
      "path": "shards/group/battery-paymason.txt",
      "form": "txt",
      "variables": 15,
-     "tokens": 841
+     "tokens": 842
     }
    ]
   },
@@ -13351,7 +13351,7 @@
      "path": "shards/group/battery-petition.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1310
+     "tokens": 1311
     },
     {
      "path": "shards/group/battery-petition.txt",
@@ -13387,13 +13387,13 @@
      "path": "shards/group/battery-physwrk.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2361
+     "tokens": 2362
     },
     {
      "path": "shards/group/battery-physwrk.txt",
      "form": "txt",
      "variables": 5,
-     "tokens": 409
+     "tokens": 410
     }
    ]
   },
@@ -13429,7 +13429,7 @@
      "path": "shards/group/battery-pistol.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 429
+     "tokens": 430
     }
    ]
   },
@@ -13531,13 +13531,13 @@
      "path": "shards/group/battery-polagree.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1352
+     "tokens": 1353
     },
     {
      "path": "shards/group/battery-polagree.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 323
+     "tokens": 324
     }
    ]
   },
@@ -13567,7 +13567,7 @@
      "path": "shards/group/battery-polaryr1.jsonl",
      "form": "jsonl",
      "variables": 8,
-     "tokens": 5335
+     "tokens": 5336
     },
     {
      "path": "shards/group/battery-polaryr1.txt",
@@ -13675,7 +13675,7 @@
      "path": "shards/group/battery-polnew.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 1041
+     "tokens": 1042
     },
     {
      "path": "shards/group/battery-polnew.txt",
@@ -13717,7 +13717,7 @@
      "path": "shards/group/battery-polnuke.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 318
+     "tokens": 319
     }
    ]
   },
@@ -14071,13 +14071,13 @@
      "path": "shards/group/battery-protest1.jsonl",
      "form": "jsonl",
      "variables": 6,
-     "tokens": 3121
+     "tokens": 3122
     },
     {
      "path": "shards/group/battery-protest1.txt",
      "form": "txt",
      "variables": 6,
-     "tokens": 508
+     "tokens": 509
     }
    ]
   },
@@ -14185,7 +14185,7 @@
      "path": "shards/group/battery-prozac.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 305
+     "tokens": 306
     }
    ]
   },
@@ -14293,7 +14293,7 @@
      "path": "shards/group/battery-prozslf1.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 417
+     "tokens": 418
     }
    ]
   },
@@ -14647,7 +14647,7 @@
      "path": "shards/group/battery-racdif5.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 945
+     "tokens": 946
     },
     {
      "path": "shards/group/battery-racdif5.txt",
@@ -14761,7 +14761,7 @@
      "path": "shards/group/battery-racpush.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 303
+     "tokens": 304
     }
    ]
   },
@@ -14797,7 +14797,7 @@
      "path": "shards/group/battery-racspeak.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 292
+     "tokens": 293
     }
    ]
   },
@@ -14833,7 +14833,7 @@
      "path": "shards/group/battery-raiseall.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 305
+     "tokens": 306
     }
    ]
   },
@@ -14869,7 +14869,7 @@
      "path": "shards/group/battery-rank.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 275
+     "tokens": 276
     }
    ]
   },
@@ -14899,7 +14899,7 @@
      "path": "shards/group/battery-rclose1.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2959
+     "tokens": 2960
     },
     {
      "path": "shards/group/battery-rclose1.txt",
@@ -15079,7 +15079,7 @@
      "path": "shards/group/battery-relalt1.jsonl",
      "form": "jsonl",
      "variables": 6,
-     "tokens": 2826
+     "tokens": 2827
     },
     {
      "path": "shards/group/battery-relalt1.txt",
@@ -15157,7 +15157,7 @@
      "path": "shards/group/battery-relhh1.txt",
      "form": "txt",
      "variables": 14,
-     "tokens": 955
+     "tokens": 956
     }
    ]
   },
@@ -15193,7 +15193,7 @@
      "path": "shards/group/battery-religcon.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 351
+     "tokens": 352
     }
    ]
   },
@@ -15229,7 +15229,7 @@
      "path": "shards/group/battery-relmarry.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 320
+     "tokens": 321
     }
    ]
   },
@@ -15367,13 +15367,13 @@
      "path": "shards/group/battery-revspeak.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1657
+     "tokens": 1658
     },
     {
      "path": "shards/group/battery-revspeak.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 314
+     "tokens": 315
     }
    ]
   },
@@ -15439,13 +15439,13 @@
      "path": "shards/group/battery-rhmewrk.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1653
+     "tokens": 1654
     },
     {
      "path": "shards/group/battery-rhmewrk.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 306
+     "tokens": 307
     }
    ]
   },
@@ -15547,7 +15547,7 @@
      "path": "shards/group/battery-rprtst1.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 1032
+     "tokens": 1033
     },
     {
      "path": "shards/group/battery-rprtst1.txt",
@@ -15583,7 +15583,7 @@
      "path": "shards/group/battery-rprtst15.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 1001
+     "tokens": 1002
     },
     {
      "path": "shards/group/battery-rprtst15.txt",
@@ -15619,7 +15619,7 @@
      "path": "shards/group/battery-rsecjob.jsonl",
      "form": "jsonl",
      "variables": 9,
-     "tokens": 4099
+     "tokens": 4100
     },
     {
      "path": "shards/group/battery-rsecjob.txt",
@@ -15661,7 +15661,7 @@
      "path": "shards/group/battery-runpower.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 268
+     "tokens": 269
     }
    ]
   },
@@ -15697,7 +15697,7 @@
      "path": "shards/group/battery-russia.txt",
      "form": "txt",
      "variables": 8,
-     "tokens": 505
+     "tokens": 506
     }
    ]
   },
@@ -15799,7 +15799,7 @@
      "path": "shards/group/battery-satcity.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2515
+     "tokens": 2516
     },
     {
      "path": "shards/group/battery-satcity.txt",
@@ -15841,7 +15841,7 @@
      "path": "shards/group/battery-satself.txt",
      "form": "txt",
      "variables": 9,
-     "tokens": 589
+     "tokens": 590
     }
    ]
   },
@@ -15871,13 +15871,13 @@
      "path": "shards/group/battery-sbind80.jsonl",
      "form": "jsonl",
      "variables": 4,
-     "tokens": 16460
+     "tokens": 16461
     },
     {
      "path": "shards/group/battery-sbind80.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 404
+     "tokens": 405
     }
    ]
   },
@@ -15907,13 +15907,13 @@
      "path": "shards/group/battery-schoolng.jsonl",
      "form": "jsonl",
      "variables": 4,
-     "tokens": 1964
+     "tokens": 1965
     },
     {
      "path": "shards/group/battery-schoolng.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 347
+     "tokens": 348
     }
    ]
   },
@@ -16087,7 +16087,7 @@
      "path": "shards/group/battery-scitest1.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2368
+     "tokens": 2369
     },
     {
      "path": "shards/group/battery-scitest1.txt",
@@ -16123,7 +16123,7 @@
      "path": "shards/group/battery-scmed.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1869
+     "tokens": 1870
     },
     {
      "path": "shards/group/battery-scmed.txt",
@@ -16201,7 +16201,7 @@
      "path": "shards/group/battery-secjob.txt",
      "form": "txt",
      "variables": 9,
-     "tokens": 642
+     "tokens": 643
     }
    ]
   },
@@ -16237,7 +16237,7 @@
      "path": "shards/group/battery-sector.txt",
      "form": "txt",
      "variables": 11,
-     "tokens": 729
+     "tokens": 730
     }
    ]
   },
@@ -16267,7 +16267,7 @@
      "path": "shards/group/battery-selfirst.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 1123
+     "tokens": 1124
     },
     {
      "path": "shards/group/battery-selfirst.txt",
@@ -16381,7 +16381,7 @@
      "path": "shards/group/battery-sellsex.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 363
+     "tokens": 364
     }
    ]
   },
@@ -16453,7 +16453,7 @@
      "path": "shards/group/battery-setwage.txt",
      "form": "txt",
      "variables": 8,
-     "tokens": 615
+     "tokens": 616
     }
    ]
   },
@@ -16489,7 +16489,7 @@
      "path": "shards/group/battery-shakeblu.txt",
      "form": "txt",
      "variables": 18,
-     "tokens": 895
+     "tokens": 896
     }
    ]
   },
@@ -16627,13 +16627,13 @@
      "path": "shards/group/battery-sisvisit.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1579
+     "tokens": 1580
     },
     {
      "path": "shards/group/battery-sisvisit.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 305
+     "tokens": 306
     }
    ]
   },
@@ -16741,7 +16741,7 @@
      "path": "shards/group/battery-socrel.txt",
      "form": "txt",
      "variables": 6,
-     "tokens": 513
+     "tokens": 514
     }
    ]
   },
@@ -16771,13 +16771,13 @@
      "path": "shards/group/battery-socsci.jsonl",
      "form": "jsonl",
      "variables": 8,
-     "tokens": 4065
+     "tokens": 4066
     },
     {
      "path": "shards/group/battery-socsci.txt",
      "form": "txt",
      "variables": 8,
-     "tokens": 658
+     "tokens": 659
     }
    ]
   },
@@ -16849,7 +16849,7 @@
      "path": "shards/group/battery-solok.txt",
      "form": "txt",
      "variables": 6,
-     "tokens": 537
+     "tokens": 538
     }
    ]
   },
@@ -16921,7 +16921,7 @@
      "path": "shards/group/battery-spden.txt",
      "form": "txt",
      "variables": 6,
-     "tokens": 541
+     "tokens": 542
     }
    ]
   },
@@ -17095,7 +17095,7 @@
      "path": "shards/group/battery-sphrs1.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1366
+     "tokens": 1367
     },
     {
      "path": "shards/group/battery-sphrs1.txt",
@@ -17131,7 +17131,7 @@
      "path": "shards/group/battery-spind.jsonl",
      "form": "jsonl",
      "variables": 4,
-     "tokens": 6031
+     "tokens": 6032
     },
     {
      "path": "shards/group/battery-spind.txt",
@@ -17167,7 +17167,7 @@
      "path": "shards/group/battery-spkath.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1524
+     "tokens": 1525
     },
     {
      "path": "shards/group/battery-spkath.txt",
@@ -17239,7 +17239,7 @@
      "path": "shards/group/battery-spkhomo.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1455
+     "tokens": 1456
     },
     {
      "path": "shards/group/battery-spkhomo.txt",
@@ -17311,13 +17311,13 @@
      "path": "shards/group/battery-spkmslm.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1392
+     "tokens": 1393
     },
     {
      "path": "shards/group/battery-spkmslm.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 358
+     "tokens": 359
     }
    ]
   },
@@ -17425,7 +17425,7 @@
      "path": "shards/group/battery-sppregnt.txt",
      "form": "txt",
      "variables": 10,
-     "tokens": 614
+     "tokens": 615
     }
    ]
   },
@@ -17461,7 +17461,7 @@
      "path": "shards/group/battery-sptmkid1.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 308
+     "tokens": 309
     }
    ]
   },
@@ -17527,7 +17527,7 @@
      "path": "shards/group/battery-srcheng1.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2681
+     "tokens": 2682
     },
     {
      "path": "shards/group/battery-srcheng1.txt",
@@ -17599,7 +17599,7 @@
      "path": "shards/group/battery-stiffpun.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 1064
+     "tokens": 1065
     },
     {
      "path": "shards/group/battery-stiffpun.txt",
@@ -17635,7 +17635,7 @@
      "path": "shards/group/battery-strike.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 1633
+     "tokens": 1634
     },
     {
      "path": "shards/group/battery-strike.txt",
@@ -17743,7 +17743,7 @@
      "path": "shards/group/battery-switch1.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 3876
+     "tokens": 3877
     },
     {
      "path": "shards/group/battery-switch1.txt",
@@ -17887,7 +17887,7 @@
      "path": "shards/group/battery-talkemp.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1408
+     "tokens": 1409
     },
     {
      "path": "shards/group/battery-talkemp.txt",
@@ -17923,7 +17923,7 @@
      "path": "shards/group/battery-taxcheat.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 1004
+     "tokens": 1005
     },
     {
      "path": "shards/group/battery-taxcheat.txt",
@@ -17995,7 +17995,7 @@
      "path": "shards/group/battery-termecon.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2597
+     "tokens": 2598
     },
     {
      "path": "shards/group/battery-termecon.txt",
@@ -18073,7 +18073,7 @@
      "path": "shards/group/battery-thisjob1.txt",
      "form": "txt",
      "variables": 7,
-     "tokens": 457
+     "tokens": 458
     }
    ]
   },
@@ -18103,7 +18103,7 @@
      "path": "shards/group/battery-timehome.jsonl",
      "form": "jsonl",
      "variables": 4,
-     "tokens": 1783
+     "tokens": 1784
     },
     {
      "path": "shards/group/battery-timehome.txt",
@@ -18145,7 +18145,7 @@
      "path": "shards/group/battery-timekid1.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 303
+     "tokens": 304
     }
    ]
   },
@@ -18217,7 +18217,7 @@
      "path": "shards/group/battery-tiredhm1.txt",
      "form": "txt",
      "variables": 8,
-     "tokens": 681
+     "tokens": 682
     }
    ]
   },
@@ -18253,7 +18253,7 @@
      "path": "shards/group/battery-tlkfam.txt",
      "form": "txt",
      "variables": 10,
-     "tokens": 784
+     "tokens": 785
     }
    ]
   },
@@ -18283,13 +18283,13 @@
      "path": "shards/group/battery-tothlth.jsonl",
      "form": "jsonl",
      "variables": 15,
-     "tokens": 7238
+     "tokens": 7239
     },
     {
      "path": "shards/group/battery-tothlth.txt",
      "form": "txt",
      "variables": 15,
-     "tokens": 796
+     "tokens": 797
     }
    ]
   },
@@ -18433,7 +18433,7 @@
      "path": "shards/group/battery-tvbears.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 335
+     "tokens": 336
     }
    ]
   },
@@ -18499,7 +18499,7 @@
      "path": "shards/group/battery-twolang.jsonl",
      "form": "jsonl",
      "variables": 6,
-     "tokens": 2801
+     "tokens": 2802
     },
     {
      "path": "shards/group/battery-twolang.txt",
@@ -18685,7 +18685,7 @@
      "path": "shards/group/battery-unrelat.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 303
+     "tokens": 304
     }
    ]
   },
@@ -18757,7 +18757,7 @@
      "path": "shards/group/battery-usclass1.txt",
      "form": "txt",
      "variables": 8,
-     "tokens": 667
+     "tokens": 668
     }
    ]
   },
@@ -18787,13 +18787,13 @@
      "path": "shards/group/battery-usepsyc1.jsonl",
      "form": "jsonl",
      "variables": 4,
-     "tokens": 1978
+     "tokens": 1979
     },
     {
      "path": "shards/group/battery-usepsyc1.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 421
+     "tokens": 422
     }
    ]
   },
@@ -18829,7 +18829,7 @@
      "path": "shards/group/battery-usspy.txt",
      "form": "txt",
      "variables": 6,
-     "tokens": 421
+     "tokens": 422
     }
    ]
   },
@@ -18937,7 +18937,7 @@
      "path": "shards/group/battery-valhlth.txt",
      "form": "txt",
      "variables": 15,
-     "tokens": 800
+     "tokens": 801
     }
    ]
   },
@@ -18967,7 +18967,7 @@
      "path": "shards/group/battery-vignei.jsonl",
      "form": "jsonl",
      "variables": 6,
-     "tokens": 2897
+     "tokens": 2898
     },
     {
      "path": "shards/group/battery-vignei.txt",
@@ -19081,7 +19081,7 @@
      "path": "shards/group/battery-voteelec.txt",
      "form": "txt",
      "variables": 10,
-     "tokens": 716
+     "tokens": 717
     }
    ]
   },
@@ -19219,7 +19219,7 @@
      "path": "shards/group/battery-whoelse1.jsonl",
      "form": "jsonl",
      "variables": 6,
-     "tokens": 2408
+     "tokens": 2409
     },
     {
      "path": "shards/group/battery-whoelse1.txt",
@@ -19255,7 +19255,7 @@
      "path": "shards/group/battery-whtchng.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2609
+     "tokens": 2610
     },
     {
      "path": "shards/group/battery-whtchng.txt",
@@ -19327,7 +19327,7 @@
      "path": "shards/group/battery-whypoor1.jsonl",
      "form": "jsonl",
      "variables": 4,
-     "tokens": 2032
+     "tokens": 2033
     },
     {
      "path": "shards/group/battery-whypoor1.txt",
@@ -19549,7 +19549,7 @@
      "path": "shards/group/battery-workfare.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 1133
+     "tokens": 1134
     },
     {
      "path": "shards/group/battery-workfare.txt",
@@ -19621,7 +19621,7 @@
      "path": "shards/group/battery-wrkearn.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1489
+     "tokens": 1490
     },
     {
      "path": "shards/group/battery-wrkearn.txt",
@@ -19693,7 +19693,7 @@
      "path": "shards/group/battery-wwwclass.jsonl",
      "form": "jsonl",
      "variables": 9,
-     "tokens": 3476
+     "tokens": 3477
     },
     {
      "path": "shards/group/battery-wwwclass.txt",
@@ -19765,7 +19765,7 @@
      "path": "shards/group/battery-xhaustn.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 1035
+     "tokens": 1036
     },
     {
      "path": "shards/group/battery-xhaustn.txt",
@@ -19801,7 +19801,7 @@
      "path": "shards/group/battery-youinflu.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 1055
+     "tokens": 1056
     },
     {
      "path": "shards/group/battery-youinflu.txt",
@@ -20015,7 +20015,7 @@
      "path": "shards/subject/affirmative-action.txt",
      "form": "txt",
      "variables": 14,
-     "tokens": 1128
+     "tokens": 1129
     }
    ]
   },
@@ -20043,13 +20043,13 @@
      "path": "shards/subject/age.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 1741
+     "tokens": 1742
     },
     {
      "path": "shards/subject/age.txt",
      "form": "txt",
      "variables": 5,
-     "tokens": 367
+     "tokens": 368
     }
    ]
   },
@@ -20247,13 +20247,13 @@
      "path": "shards/subject/anomia.jsonl",
      "form": "jsonl",
      "variables": 11,
-     "tokens": 4917
+     "tokens": 4918
     },
     {
      "path": "shards/subject/anomia.txt",
      "form": "txt",
      "variables": 11,
-     "tokens": 848
+     "tokens": 849
     }
    ]
   },
@@ -20349,7 +20349,7 @@
      "path": "shards/subject/asian-americans.jsonl",
      "form": "jsonl",
      "variables": 31,
-     "tokens": 14820
+     "tokens": 14821
     },
     {
      "path": "shards/subject/asian-americans.txt",
@@ -20451,7 +20451,7 @@
      "path": "shards/subject/birth-control.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2017
+     "tokens": 2018
     },
     {
      "path": "shards/subject/birth-control.txt",
@@ -20485,7 +20485,7 @@
      "path": "shards/subject/birth-order.jsonl",
      "form": "jsonl",
      "variables": 1,
-     "tokens": 422
+     "tokens": 423
     },
     {
      "path": "shards/subject/birth-order.txt",
@@ -20525,7 +20525,7 @@
      "path": "shards/subject/blacks.part2.jsonl",
      "form": "jsonl",
      "variables": 6,
-     "tokens": 2847
+     "tokens": 2848
     },
     {
      "path": "shards/subject/blacks.txt",
@@ -20593,7 +20593,7 @@
      "path": "shards/subject/business.jsonl",
      "form": "jsonl",
      "variables": 28,
-     "tokens": 11217
+     "tokens": 11218
     },
     {
      "path": "shards/subject/business.txt",
@@ -20627,7 +20627,7 @@
      "path": "shards/subject/capital-punishment.jsonl",
      "form": "jsonl",
      "variables": 6,
-     "tokens": 2337
+     "tokens": 2338
     },
     {
      "path": "shards/subject/capital-punishment.txt",
@@ -20673,13 +20673,13 @@
      "path": "shards/subject/children.part3.jsonl",
      "form": "jsonl",
      "variables": 27,
-     "tokens": 19500
+     "tokens": 19501
     },
     {
      "path": "shards/subject/children.part4.jsonl",
      "form": "jsonl",
      "variables": 31,
-     "tokens": 19525
+     "tokens": 19526
     },
     {
      "path": "shards/subject/children.part5.jsonl",
@@ -20691,7 +20691,7 @@
      "path": "shards/subject/children.part6.jsonl",
      "form": "jsonl",
      "variables": 47,
-     "tokens": 19212
+     "tokens": 19213
     },
     {
      "path": "shards/subject/children.part7.jsonl",
@@ -20817,7 +20817,7 @@
      "path": "shards/subject/cohabitation.part2.jsonl",
      "form": "jsonl",
      "variables": 14,
-     "tokens": 8981
+     "tokens": 8982
     },
     {
      "path": "shards/subject/cohabitation.txt",
@@ -20989,7 +20989,7 @@
      "path": "shards/subject/contribute-money-to.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 340
+     "tokens": 341
     }
    ]
   },
@@ -21221,13 +21221,13 @@
      "path": "shards/subject/date-of-interview.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 812
+     "tokens": 813
     },
     {
      "path": "shards/subject/date-of-interview.txt",
      "form": "txt",
      "variables": 3,
-     "tokens": 200
+     "tokens": 201
     }
    ]
   },
@@ -21363,7 +21363,7 @@
      "path": "shards/subject/divorce.txt",
      "form": "txt",
      "variables": 18,
-     "tokens": 1068
+     "tokens": 1069
     }
    ]
   },
@@ -21391,7 +21391,7 @@
      "path": "shards/subject/drinking.jsonl",
      "form": "jsonl",
      "variables": 19,
-     "tokens": 8646
+     "tokens": 8647
     },
     {
      "path": "shards/subject/drinking.txt",
@@ -21431,7 +21431,7 @@
      "path": "shards/subject/drug-use-and-addiction.txt",
      "form": "txt",
      "variables": 13,
-     "tokens": 804
+     "tokens": 805
     }
    ]
   },
@@ -21459,13 +21459,13 @@
      "path": "shards/subject/dwelling-r-s.jsonl",
      "form": "jsonl",
      "variables": 16,
-     "tokens": 6137
+     "tokens": 6138
     },
     {
      "path": "shards/subject/dwelling-r-s.txt",
      "form": "txt",
      "variables": 16,
-     "tokens": 1103
+     "tokens": 1104
     }
    ]
   },
@@ -21493,7 +21493,7 @@
      "path": "shards/subject/economy.part1.jsonl",
      "form": "jsonl",
      "variables": 44,
-     "tokens": 19523
+     "tokens": 19524
     },
     {
      "path": "shards/subject/economy.part2.jsonl",
@@ -21539,7 +21539,7 @@
      "path": "shards/subject/education.part2.jsonl",
      "form": "jsonl",
      "variables": 43,
-     "tokens": 18258
+     "tokens": 18259
     },
     {
      "path": "shards/subject/education.part3.jsonl",
@@ -21557,7 +21557,7 @@
      "path": "shards/subject/education.txt",
      "form": "txt",
      "variables": 126,
-     "tokens": 7022
+     "tokens": 7023
     }
    ]
   },
@@ -21643,19 +21643,19 @@
      "path": "shards/subject/environment.part2.jsonl",
      "form": "jsonl",
      "variables": 45,
-     "tokens": 19404
+     "tokens": 19405
     },
     {
      "path": "shards/subject/environment.part3.jsonl",
      "form": "jsonl",
      "variables": 44,
-     "tokens": 17406
+     "tokens": 17407
     },
     {
      "path": "shards/subject/environment.txt",
      "form": "txt",
      "variables": 127,
-     "tokens": 7682
+     "tokens": 7683
     }
    ]
   },
@@ -21717,7 +21717,7 @@
      "path": "shards/subject/ethnicity.part1.jsonl",
      "form": "jsonl",
      "variables": 33,
-     "tokens": 18832
+     "tokens": 18833
     },
     {
      "path": "shards/subject/ethnicity.part2.jsonl",
@@ -21729,7 +21729,7 @@
      "path": "shards/subject/ethnicity.txt",
      "form": "txt",
      "variables": 43,
-     "tokens": 2688
+     "tokens": 2689
     }
    ]
   },
@@ -21821,13 +21821,13 @@
      "path": "shards/subject/family.part6.jsonl",
      "form": "jsonl",
      "variables": 19,
-     "tokens": 18843
+     "tokens": 18844
     },
     {
      "path": "shards/subject/family.part7.jsonl",
      "form": "jsonl",
      "variables": 20,
-     "tokens": 19520
+     "tokens": 19521
     },
     {
      "path": "shards/subject/family.part8.jsonl",
@@ -21839,7 +21839,7 @@
      "path": "shards/subject/family.part9.jsonl",
      "form": "jsonl",
      "variables": 17,
-     "tokens": 10779
+     "tokens": 10780
     },
     {
      "path": "shards/subject/family.txt",
@@ -21891,13 +21891,13 @@
      "path": "shards/subject/federal-government.part4.jsonl",
      "form": "jsonl",
      "variables": 23,
-     "tokens": 10110
+     "tokens": 10111
     },
     {
      "path": "shards/subject/federal-government.txt",
      "form": "txt",
      "variables": 135,
-     "tokens": 7541
+     "tokens": 7542
     }
    ]
   },
@@ -22079,7 +22079,7 @@
      "path": "shards/subject/friends.part2.jsonl",
      "form": "jsonl",
      "variables": 8,
-     "tokens": 3648
+     "tokens": 3649
     },
     {
      "path": "shards/subject/friends.txt",
@@ -22147,7 +22147,7 @@
      "path": "shards/subject/gays-and-lesbians.jsonl",
      "form": "jsonl",
      "variables": 30,
-     "tokens": 12218
+     "tokens": 12219
     },
     {
      "path": "shards/subject/gays-and-lesbians.txt",
@@ -22221,7 +22221,7 @@
      "path": "shards/subject/geographic-mobility.txt",
      "form": "txt",
      "variables": 1,
-     "tokens": 197
+     "tokens": 198
     }
    ]
   },
@@ -22249,7 +22249,7 @@
      "path": "shards/subject/guns.jsonl",
      "form": "jsonl",
      "variables": 23,
-     "tokens": 9507
+     "tokens": 9508
     },
     {
      "path": "shards/subject/guns.txt",
@@ -22409,13 +22409,13 @@
      "path": "shards/subject/homicide.jsonl",
      "form": "jsonl",
      "variables": 16,
-     "tokens": 6308
+     "tokens": 6309
     },
     {
      "path": "shards/subject/homicide.txt",
      "form": "txt",
      "variables": 16,
-     "tokens": 950
+     "tokens": 951
     }
    ]
   },
@@ -22477,7 +22477,7 @@
      "path": "shards/subject/household.part1.jsonl",
      "form": "jsonl",
      "variables": 53,
-     "tokens": 19555
+     "tokens": 19556
     },
     {
      "path": "shards/subject/household.part2.jsonl",
@@ -22559,7 +22559,7 @@
      "path": "shards/subject/housing.jsonl",
      "form": "jsonl",
      "variables": 4,
-     "tokens": 1793
+     "tokens": 1794
     },
     {
      "path": "shards/subject/housing.txt",
@@ -22633,7 +22633,7 @@
      "path": "shards/subject/immigration.txt",
      "form": "txt",
      "variables": 37,
-     "tokens": 2246
+     "tokens": 2247
     }
    ]
   },
@@ -22701,7 +22701,7 @@
      "path": "shards/subject/income.part2.jsonl",
      "form": "jsonl",
      "variables": 36,
-     "tokens": 14904
+     "tokens": 14905
     },
     {
      "path": "shards/subject/income.txt",
@@ -22735,13 +22735,13 @@
      "path": "shards/subject/industry.part1.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 18932
+     "tokens": 18933
     },
     {
      "path": "shards/subject/industry.part2.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 14888
+     "tokens": 14889
     },
     {
      "path": "shards/subject/industry.part3.jsonl",
@@ -22821,7 +22821,7 @@
      "path": "shards/subject/interview.jsonl",
      "form": "jsonl",
      "variables": 33,
-     "tokens": 11422
+     "tokens": 11423
     },
     {
      "path": "shards/subject/interview.txt",
@@ -22889,7 +22889,7 @@
      "path": "shards/subject/job.part1.jsonl",
      "form": "jsonl",
      "variables": 46,
-     "tokens": 19269
+     "tokens": 19270
     },
     {
      "path": "shards/subject/job.part2.jsonl",
@@ -22925,7 +22925,7 @@
      "path": "shards/subject/job.part7.jsonl",
      "form": "jsonl",
      "variables": 46,
-     "tokens": 19433
+     "tokens": 19434
     },
     {
      "path": "shards/subject/job.part8.jsonl",
@@ -22983,7 +22983,7 @@
      "path": "shards/subject/knowledge.part2.jsonl",
      "form": "jsonl",
      "variables": 41,
-     "tokens": 19390
+     "tokens": 19391
     },
     {
      "path": "shards/subject/knowledge.part3.jsonl",
@@ -23063,7 +23063,7 @@
      "path": "shards/subject/labor-unions.txt",
      "form": "txt",
      "variables": 9,
-     "tokens": 586
+     "tokens": 587
     }
    ]
   },
@@ -23103,7 +23103,7 @@
      "path": "shards/subject/language.txt",
      "form": "txt",
      "variables": 34,
-     "tokens": 1876
+     "tokens": 1877
     }
    ]
   },
@@ -23131,7 +23131,7 @@
      "path": "shards/subject/leisure.part1.jsonl",
      "form": "jsonl",
      "variables": 44,
-     "tokens": 19319
+     "tokens": 19320
     },
     {
      "path": "shards/subject/leisure.part2.jsonl",
@@ -23245,7 +23245,7 @@
      "path": "shards/subject/life-outlook.txt",
      "form": "txt",
      "variables": 1,
-     "tokens": 183
+     "tokens": 184
     }
    ]
   },
@@ -23279,7 +23279,7 @@
      "path": "shards/subject/marijuana.txt",
      "form": "txt",
      "variables": 2,
-     "tokens": 237
+     "tokens": 238
     }
    ]
   },
@@ -23313,7 +23313,7 @@
      "path": "shards/subject/marital-status.txt",
      "form": "txt",
      "variables": 17,
-     "tokens": 844
+     "tokens": 845
     }
    ]
   },
@@ -23375,7 +23375,7 @@
      "path": "shards/subject/media.jsonl",
      "form": "jsonl",
      "variables": 4,
-     "tokens": 1656
+     "tokens": 1657
     },
     {
      "path": "shards/subject/media.txt",
@@ -23409,7 +23409,7 @@
      "path": "shards/subject/men.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2272
+     "tokens": 2273
     },
     {
      "path": "shards/subject/men.txt",
@@ -23443,7 +23443,7 @@
      "path": "shards/subject/mental-health.part1.jsonl",
      "form": "jsonl",
      "variables": 39,
-     "tokens": 19380
+     "tokens": 19381
     },
     {
      "path": "shards/subject/mental-health.part2.jsonl",
@@ -23479,7 +23479,7 @@
      "path": "shards/subject/mental-health.txt",
      "form": "txt",
      "variables": 267,
-     "tokens": 15474
+     "tokens": 15475
     }
    ]
   },
@@ -23513,7 +23513,7 @@
      "path": "shards/subject/military.part2.jsonl",
      "form": "jsonl",
      "variables": 1,
-     "tokens": 655
+     "tokens": 656
     },
     {
      "path": "shards/subject/military.txt",
@@ -23547,13 +23547,13 @@
      "path": "shards/subject/movies.jsonl",
      "form": "jsonl",
      "variables": 5,
-     "tokens": 2158
+     "tokens": 2159
     },
     {
      "path": "shards/subject/movies.txt",
      "form": "txt",
      "variables": 5,
-     "tokens": 367
+     "tokens": 368
     }
    ]
   },
@@ -23581,13 +23581,13 @@
      "path": "shards/subject/music.jsonl",
      "form": "jsonl",
      "variables": 20,
-     "tokens": 10802
+     "tokens": 10803
     },
     {
      "path": "shards/subject/music.txt",
      "form": "txt",
      "variables": 20,
-     "tokens": 938
+     "tokens": 939
     }
    ]
   },
@@ -23621,7 +23621,7 @@
      "path": "shards/subject/nativity.txt",
      "form": "txt",
      "variables": 7,
-     "tokens": 467
+     "tokens": 468
     }
    ]
   },
@@ -23719,7 +23719,7 @@
      "path": "shards/subject/occupation.part7.jsonl",
      "form": "jsonl",
      "variables": 2,
-     "tokens": 17272
+     "tokens": 17273
     },
     {
      "path": "shards/subject/occupation.part8.jsonl",
@@ -23737,7 +23737,7 @@
      "path": "shards/subject/occupation.part10.jsonl",
      "form": "jsonl",
      "variables": 9,
-     "tokens": 18982
+     "tokens": 18983
     },
     {
      "path": "shards/subject/occupation.part11.jsonl",
@@ -23749,7 +23749,7 @@
      "path": "shards/subject/occupation.part12.jsonl",
      "form": "jsonl",
      "variables": 45,
-     "tokens": 19323
+     "tokens": 19324
     },
     {
      "path": "shards/subject/occupation.part13.jsonl",
@@ -23829,7 +23829,7 @@
      "path": "shards/subject/opportunity.jsonl",
      "form": "jsonl",
      "variables": 16,
-     "tokens": 6492
+     "tokens": 6493
     },
     {
      "path": "shards/subject/opportunity.txt",
@@ -23903,7 +23903,7 @@
      "path": "shards/subject/parents.txt",
      "form": "txt",
      "variables": 28,
-     "tokens": 1440
+     "tokens": 1441
     }
    ]
   },
@@ -23937,7 +23937,7 @@
      "path": "shards/subject/people.txt",
      "form": "txt",
      "variables": 13,
-     "tokens": 884
+     "tokens": 885
     }
    ]
   },
@@ -23965,7 +23965,7 @@
      "path": "shards/subject/police.jsonl",
      "form": "jsonl",
      "variables": 10,
-     "tokens": 4309
+     "tokens": 4310
     },
     {
      "path": "shards/subject/police.txt",
@@ -24005,7 +24005,7 @@
      "path": "shards/subject/political.part2.jsonl",
      "form": "jsonl",
      "variables": 48,
-     "tokens": 19314
+     "tokens": 19315
     },
     {
      "path": "shards/subject/political.part3.jsonl",
@@ -24017,7 +24017,7 @@
      "path": "shards/subject/political.part4.jsonl",
      "form": "jsonl",
      "variables": 27,
-     "tokens": 11654
+     "tokens": 11655
     },
     {
      "path": "shards/subject/political.txt",
@@ -24051,7 +24051,7 @@
      "path": "shards/subject/poverty.jsonl",
      "form": "jsonl",
      "variables": 20,
-     "tokens": 9838
+     "tokens": 9839
     },
     {
      "path": "shards/subject/poverty.txt",
@@ -24159,7 +24159,7 @@
      "path": "shards/subject/protest.txt",
      "form": "txt",
      "variables": 10,
-     "tokens": 697
+     "tokens": 698
     }
    ]
   },
@@ -24193,7 +24193,7 @@
      "path": "shards/subject/purchases-transactions.part2.jsonl",
      "form": "jsonl",
      "variables": 33,
-     "tokens": 15603
+     "tokens": 15604
     },
     {
      "path": "shards/subject/purchases-transactions.txt",
@@ -24285,7 +24285,7 @@
      "path": "shards/subject/radio-listening.txt",
      "form": "txt",
      "variables": 1,
-     "tokens": 195
+     "tokens": 196
     }
    ]
   },
@@ -24467,7 +24467,7 @@
      "path": "shards/subject/religion.part4.jsonl",
      "form": "jsonl",
      "variables": 42,
-     "tokens": 19459
+     "tokens": 19460
     },
     {
      "path": "shards/subject/religion.part5.jsonl",
@@ -24485,7 +24485,7 @@
      "path": "shards/subject/religion.part7.jsonl",
      "form": "jsonl",
      "variables": 52,
-     "tokens": 19484
+     "tokens": 19485
     },
     {
      "path": "shards/subject/religion.part8.jsonl",
@@ -24497,7 +24497,7 @@
      "path": "shards/subject/religion.part9.jsonl",
      "form": "jsonl",
      "variables": 10,
-     "tokens": 19205
+     "tokens": 19206
     },
     {
      "path": "shards/subject/religion.part10.jsonl",
@@ -24515,7 +24515,7 @@
      "path": "shards/subject/religion.part1.txt",
      "form": "txt",
      "variables": 369,
-     "tokens": 19196
+     "tokens": 19197
     },
     {
      "path": "shards/subject/religion.part2.txt",
@@ -24555,7 +24555,7 @@
      "path": "shards/subject/residence.txt",
      "form": "txt",
      "variables": 38,
-     "tokens": 2081
+     "tokens": 2082
     }
    ]
   },
@@ -24583,13 +24583,13 @@
      "path": "shards/subject/robbery.jsonl",
      "form": "jsonl",
      "variables": 1,
-     "tokens": 445
+     "tokens": 446
     },
     {
      "path": "shards/subject/robbery.txt",
      "form": "txt",
      "variables": 1,
-     "tokens": 200
+     "tokens": 201
     }
    ]
   },
@@ -24651,7 +24651,7 @@
      "path": "shards/subject/salience-of-issues.jsonl",
      "form": "jsonl",
      "variables": 17,
-     "tokens": 7120
+     "tokens": 7121
     },
     {
      "path": "shards/subject/salience-of-issues.txt",
@@ -24685,7 +24685,7 @@
      "path": "shards/subject/sample.jsonl",
      "form": "jsonl",
      "variables": 12,
-     "tokens": 3307
+     "tokens": 3308
     },
     {
      "path": "shards/subject/sample.txt",
@@ -24753,7 +24753,7 @@
      "path": "shards/subject/science.part1.jsonl",
      "form": "jsonl",
      "variables": 41,
-     "tokens": 19505
+     "tokens": 19506
     },
     {
      "path": "shards/subject/science.part2.jsonl",
@@ -24777,7 +24777,7 @@
      "path": "shards/subject/science.part5.jsonl",
      "form": "jsonl",
      "variables": 14,
-     "tokens": 6053
+     "tokens": 6054
     },
     {
      "path": "shards/subject/science.txt",
@@ -24931,7 +24931,7 @@
      "path": "shards/subject/size-of-place-of-interview.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1223
+     "tokens": 1224
     },
     {
      "path": "shards/subject/size-of-place-of-interview.txt",
@@ -24965,7 +24965,7 @@
      "path": "shards/subject/smoking.jsonl",
      "form": "jsonl",
      "variables": 6,
-     "tokens": 2016
+     "tokens": 2017
     },
     {
      "path": "shards/subject/smoking.txt",
@@ -25033,7 +25033,7 @@
      "path": "shards/subject/social-class.jsonl",
      "form": "jsonl",
      "variables": 38,
-     "tokens": 17299
+     "tokens": 17300
     },
     {
      "path": "shards/subject/social-class.txt",
@@ -25113,7 +25113,7 @@
      "path": "shards/subject/social-networks.part3.jsonl",
      "form": "jsonl",
      "variables": 53,
-     "tokens": 19487
+     "tokens": 19488
     },
     {
      "path": "shards/subject/social-networks.part4.jsonl",
@@ -25149,7 +25149,7 @@
      "path": "shards/subject/social-networks.txt",
      "form": "txt",
      "variables": 297,
-     "tokens": 16787
+     "tokens": 16788
     }
    ]
   },
@@ -25177,7 +25177,7 @@
      "path": "shards/subject/social-security.jsonl",
      "form": "jsonl",
      "variables": 3,
-     "tokens": 1278
+     "tokens": 1279
     },
     {
      "path": "shards/subject/social-security.txt",
@@ -25211,7 +25211,7 @@
      "path": "shards/subject/southern-whites.jsonl",
      "form": "jsonl",
      "variables": 9,
-     "tokens": 5464
+     "tokens": 5465
     },
     {
      "path": "shards/subject/southern-whites.txt",
@@ -25245,7 +25245,7 @@
      "path": "shards/subject/spending.part1.jsonl",
      "form": "jsonl",
      "variables": 33,
-     "tokens": 19581
+     "tokens": 19582
     },
     {
      "path": "shards/subject/spending.part2.jsonl",
@@ -25291,13 +25291,13 @@
      "path": "shards/subject/split-ballots.part2.jsonl",
      "form": "jsonl",
      "variables": 42,
-     "tokens": 19087
+     "tokens": 19088
     },
     {
      "path": "shards/subject/split-ballots.part3.jsonl",
      "form": "jsonl",
      "variables": 45,
-     "tokens": 19390
+     "tokens": 19391
     },
     {
      "path": "shards/subject/split-ballots.part4.jsonl",
@@ -25401,7 +25401,7 @@
      "path": "shards/subject/success.txt",
      "form": "txt",
      "variables": 8,
-     "tokens": 499
+     "tokens": 500
     }
    ]
   },
@@ -25497,7 +25497,7 @@
      "path": "shards/subject/taxes.jsonl",
      "form": "jsonl",
      "variables": 17,
-     "tokens": 7970
+     "tokens": 7971
     },
     {
      "path": "shards/subject/taxes.txt",
@@ -25531,7 +25531,7 @@
      "path": "shards/subject/technology.jsonl",
      "form": "jsonl",
      "variables": 9,
-     "tokens": 3788
+     "tokens": 3789
     },
     {
      "path": "shards/subject/technology.txt",
@@ -25571,7 +25571,7 @@
      "path": "shards/subject/telephone-in-household.txt",
      "form": "txt",
      "variables": 1,
-     "tokens": 213
+     "tokens": 214
     }
    ]
   },
@@ -25639,7 +25639,7 @@
      "path": "shards/subject/terminal-illness.txt",
      "form": "txt",
      "variables": 16,
-     "tokens": 972
+     "tokens": 973
     }
    ]
   },
@@ -25667,7 +25667,7 @@
      "path": "shards/subject/terrorism.jsonl",
      "form": "jsonl",
      "variables": 32,
-     "tokens": 13125
+     "tokens": 13126
     },
     {
      "path": "shards/subject/terrorism.txt",
@@ -25855,7 +25855,7 @@
      "path": "shards/subject/united-states.part1.jsonl",
      "form": "jsonl",
      "variables": 32,
-     "tokens": 19099
+     "tokens": 19100
     },
     {
      "path": "shards/subject/united-states.part2.jsonl",
@@ -25879,13 +25879,13 @@
      "path": "shards/subject/united-states.part5.jsonl",
      "form": "jsonl",
      "variables": 45,
-     "tokens": 19581
+     "tokens": 19582
     },
     {
      "path": "shards/subject/united-states.part6.jsonl",
      "form": "jsonl",
      "variables": 40,
-     "tokens": 19534
+     "tokens": 19535
     },
     {
      "path": "shards/subject/united-states.part7.jsonl",
@@ -25925,7 +25925,7 @@
      "path": "shards/subject/values.jsonl",
      "form": "jsonl",
      "variables": 16,
-     "tokens": 8796
+     "tokens": 8797
     },
     {
      "path": "shards/subject/values.txt",
@@ -25965,7 +25965,7 @@
      "path": "shards/subject/veteran-status.txt",
      "form": "txt",
      "variables": 4,
-     "tokens": 375
+     "tokens": 376
     }
    ]
   },
@@ -26095,7 +26095,7 @@
      "path": "shards/subject/voluntary-associations.part1.jsonl",
      "form": "jsonl",
      "variables": 47,
-     "tokens": 19445
+     "tokens": 19446
     },
     {
      "path": "shards/subject/voluntary-associations.part2.jsonl",
@@ -26125,7 +26125,7 @@
      "path": "shards/subject/voluntary-associations.part6.jsonl",
      "form": "jsonl",
      "variables": 64,
-     "tokens": 19439
+     "tokens": 19440
     },
     {
      "path": "shards/subject/voluntary-associations.part7.jsonl",
@@ -26387,7 +26387,7 @@
      "path": "shards/subject/work.part2.jsonl",
      "form": "jsonl",
      "variables": 45,
-     "tokens": 19463
+     "tokens": 19464
     },
     {
      "path": "shards/subject/work.part3.jsonl",
@@ -26473,7 +26473,7 @@
      "path": "shards/subject/world-view.jsonl",
      "form": "jsonl",
      "variables": 14,
-     "tokens": 6516
+     "tokens": 6517
     },
     {
      "path": "shards/subject/world-view.txt",
@@ -26601,7 +26601,7 @@
      "path": "shards/scale/spending-3.txt",
      "form": "txt",
      "variables": 45,
-     "tokens": 2204
+     "tokens": 2205
     }
    ]
   },
@@ -26651,7 +26651,7 @@
      "path": "shards/scale/yes-no.part4.jsonl",
      "form": "jsonl",
      "variables": 52,
-     "tokens": 19346
+     "tokens": 19347
     },
     {
      "path": "shards/scale/yes-no.part5.jsonl",
@@ -26735,7 +26735,7 @@
      "path": "shards/scale/yes-no.part18.jsonl",
      "form": "jsonl",
      "variables": 59,
-     "tokens": 19511
+     "tokens": 19512
     },
     {
      "path": "shards/scale/yes-no.part19.jsonl",
@@ -26747,7 +26747,7 @@
      "path": "shards/scale/yes-no.part20.jsonl",
      "form": "jsonl",
      "variables": 36,
-     "tokens": 19423
+     "tokens": 19424
     },
     {
      "path": "shards/scale/yes-no.part21.jsonl",
@@ -26771,7 +26771,7 @@
      "path": "shards/scale/yes-no.part24.jsonl",
      "form": "jsonl",
      "variables": 59,
-     "tokens": 19299
+     "tokens": 19300
     },
     {
      "path": "shards/scale/yes-no.part25.jsonl",
@@ -26801,13 +26801,13 @@
      "path": "shards/scale/yes-no.part3.txt",
      "form": "txt",
      "variables": 345,
-     "tokens": 19238
+     "tokens": 19239
     },
     {
      "path": "shards/scale/yes-no.part4.txt",
      "form": "txt",
      "variables": 152,
-     "tokens": 8502
+     "tokens": 8503
     }
    ]
   }
@@ -26817,7 +26817,7 @@
   {
    "path": "variables.part1.txt",
    "variables": 397,
-   "tokens": 19114
+   "tokens": 19115
   },
   {
    "path": "variables.part2.txt",
@@ -26832,12 +26832,12 @@
   {
    "path": "variables.part4.txt",
    "variables": 384,
-   "tokens": 19145
+   "tokens": 19146
   },
   {
    "path": "variables.part5.txt",
    "variables": 397,
-   "tokens": 19121
+   "tokens": 19122
   },
   {
    "path": "variables.part6.txt",
@@ -26882,7 +26882,7 @@
   {
    "path": "variables.part14.txt",
    "variables": 402,
-   "tokens": 19109
+   "tokens": 19110
   },
   {
    "path": "variables.part15.txt",
@@ -26892,7 +26892,7 @@
   {
    "path": "variables.part16.txt",
    "variables": 398,
-   "tokens": 19135
+   "tokens": 19136
   },
   {
    "path": "variables.part17.txt",
@@ -26904,5 +26904,12 @@
    "variables": 157,
    "tokens": 6640
   }
+ ],
+ "using": [
+  "USING.md",
+  ".github/ISSUE_TEMPLATE/config.yml",
+  ".github/ISSUE_TEMPLATE/data-problem.yml",
+  ".github/ISSUE_TEMPLATE/link-problem.yml",
+  ".github/ISSUE_TEMPLATE/request.yml"
  ]
 }

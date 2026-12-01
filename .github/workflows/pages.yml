@@ -36,7 +36,7 @@ jobs:
 
       - name: The toolkit version this repo was built with (pdt-gss isn't made from the template)
         id: toolkit
-        run: echo "tag=v0.2.14" >> "$GITHUB_OUTPUT"
+        run: echo "tag=v0.2.15" >> "$GITHUB_OUTPUT"
 
       - name: Check out the toolkit at that version
         uses: actions/checkout@v4

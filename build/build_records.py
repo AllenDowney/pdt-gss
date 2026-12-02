@@ -544,24 +544,30 @@ def add_role(record, spec):
     """role (STANDARD.md §4.1). By rule: identifier for the release's key, weight for the design's
     weights, design for its strata and PSU (dataset.yaml). Then the reviewed lists in
     build/slice.yaml (roles, with reasons in roles_by). Otherwise answer, when gssrdoc or the
-    codebook gives question text. The schema has no provenance entry for role, so the reasons
-    stay in build/slice.yaml."""
+    codebook gives question text."""
     design = DATASET_YAML.get("design") or {}
     rel = next(r for r in DATASET_YAML["releases"] if r["id"] == record["release"])
     weights = {w if isinstance(w, str) else w["name"] for w in design.get("weights") or []}
     hand = {v: role for role, names in (spec.get("roles") or {}).items() for v in names}
     name = record["name"]
+    rule = {"origin": "rule", "rule": "gss_role", "rule_version": "0.1"}
+    by = dict(spec.get("roles_by") or {})
+    notes = by.pop("notes", {})
     if name in (rel.get("key") or []):
-        record["role"] = "identifier"
+        role, origin = "identifier", {**rule, "note": "In the release's key (dataset.yaml)."}
     elif name in weights:
-        record["role"] = "weight"
+        role, origin = "weight", {**rule, "note": "Named in the design's weights (dataset.yaml)."}
     elif name in {design.get("strata"), design.get("psu")}:
-        record["role"] = "design"
+        role, origin = "design", {**rule, "note": "The design's strata or PSU (dataset.yaml)."}
     elif name in hand:
-        record["role"] = hand[name]
+        role = hand[name]
+        origin = {"origin": "hand", **by, **({"note": " ".join(notes[role].split())} if role in notes else {})}
     elif record.get("questions"):
-        record["role"] = "answer"
-
+        role, origin = "answer", {**rule, "note": "gssrdoc or the codebook gives question text."}
+    else:
+        return
+    record["role"] = role
+    record.setdefault("provenance", {}).setdefault("fields", {})["role"] = origin
 
 def main():
     spec = load_yaml("slice.yaml")

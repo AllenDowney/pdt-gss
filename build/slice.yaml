@@ -46,3 +46,44 @@ measure_decisions:
 # Ends of valid ranges that are top- or bottom-coded.
 top_coded:
   age: "89 means 89 or older."
+
+# role (STANDARD.md §4.1). The build gives identifier to the key (year, id), weight to the design's
+# weights and design to its strata and PSU (dataset.yaml), then these reviewed lists, then answer
+# to every other variable with question text. Reviewed by label against gssrdoc and the 2024
+# codebook; the reasons are in roles_by.
+roles:
+  weight: [formwt, oversamp, weight_issp, wtssps_nea, wtssnrps_nea, wtssps_next, wtssnrps_next]
+  recode: [adults, babies, babies_7222, babies_exp, babies_exp_22, cohort, coind10, coisco08, coninc, conrinc, coocc10, copres10, copres105plus, cosei10, dotdata, dotged, dotpeop, dotpres, dotsvp, dotthng, ethnum, famgen, famgen_7522, famgen_exp, famgen_exp_22, firstsei, hhrace, hhtype, hhtype1, hhtype1_exp, hompop, hompop_7222, indus07, indus10, indus80, industry, isco08, isco88, kdind10, kdind80, kdocc10, kdocc80, kdpres10, kdpres105plus, kdpres80, maind10, maind80, maisco08, maisco88, maocc10, maocc80, mapres10, mapres105plus, mapres80, masei, masei10, occ, occ10, occ80, occonet, padotdat, padotged, padotpeo, padotpre, padotsvp, padotthn, paind10, paind16, paind80, paisco08, paisco88, paocc10, paocc16, paocc80, papres10, papres105plus, papres16, papres80, pasei, pasei10, pres_ts, prestg10, prestg105plus, prestg80, prestige, preteen, preteen_7222, preteen_exp, preteen_exp_22, realinc, realrinc, respnum, rplace, rplace_7522, sbind10, sbind80, sbocc10, sbocc80, sbpres10, sbpres105plus, sbpres80, sei, sei10, spdotdat, spdotged, spdotpeo, spdotpre, spdotsvp, spdotthn, spethnum, spind, spind10, spind80, spisco08, spisco88, spocc, spocc10, spocc80, sppres, sppres10, sppres105plus, sppres80, spsei, spsei10, teens, teens_7222, teens_exp, teens_exp_22, visitors, vote_ts, wordsum, zodiac]
+  administrative: [ballot, comprend, consent, coop, coop2, dateintv, dateintv_next, easyget, feelevel, feeused, fileversion, incentiv, indstatus, indtag, intage, intage_0418, intethn, inthisp, intid, intrace1, intrace2, intrace3, intsex, intyrs, intyrs_0418, issp, kdindstatus, kdindtag, kdoccstatus, kdocctag, kish, lngthinv, maindstatus, maindtag, maoccstatus, maocctag, mode, neaeligible, nexteligible, occstatus, occtag, paindstatus, paindtag, paoccstatus, paocctag, phase, robject, rundrstd, sampcode, sample, saqgene, saqissp, saqsex, sbindstatus, sbindtag, sboccstatus, sbocctag, scimode, spaneng, spanint, sphedindstatus, sphedindtag, sphedoccstatus, sphedocctag, spindstatus, spindtag, spoccstatus, spocctag, version]
+  observed: [region, region_7222, xnorcsiz, srcbelt, size, dwelling, dwelling_8222, intrwght, rweight]
+  answer: [creator, class, union, racdif1x, racdif2x, racdif3x, racdif4x]
+roles_by:
+  author: Claude (PublicDataToolkit Task 82)
+  date: "2026-12-02"
+  notes:
+    weight: >
+      Weights the design doesn't list: formwt ("Weight deal with experimental randomization"),
+      oversamp ("Weights for black oversamples"), weight_issp, and the NEA and GSS Next follow-on
+      weights (wtssps_nea, wtssnrps_nea, wtssps_next, wtssnrps_next).
+    recode: >
+      NORC's coding of answers into measures: census occupation and industry codes, ISCO, O*Net
+      and NAICS codes, occupational prestige scores, socioeconomic indexes, D.O.T. codes and TEMME
+      prestige (their labels say so); incomes in constant dollars (realinc, realrinc, coninc,
+      conrinc); cohort, zodiac and the vocabulary score wordsum; the household roster's summaries
+      (hompop, babies, preteen, teens, adults, hhrace, hhtype, famgen, rplace, respnum, visitors
+      and their period versions); ethnum and spethnum ("[RECODE OF ETHNIC-ETH3]"); vote_ts and
+      pres_ts, which NORC "combined to construct" from VOTE68-VOTE20 and PRES68-PRES20.
+    administrative: >
+      The interview's paradata and NORC's bookkeeping: occupation and industry coding tags and
+      statuses; the interviewer's ratings of the interview (coop, comprend, rundrstd, robject);
+      the interviewer's characteristics; fees, length, difficulty, mode, consent, language and
+      the self-administered modules done; ballot, version, issp, sampcode ("Sampling error
+      code", not one of the design's strata or PSU), sample, phase; the interview date; the file
+      version, kish, and the follow-on eligibility flags.
+    observed: >
+      Recorded, not asked: region and the size-of-place codes (from the interview's location),
+      the type of structure (dwelling), and the interviewer's rating of the respondent's weight
+      (intrwght, rweight).
+    answer: >
+      Questions the codebook describes without question text in gssrdoc (creator, class, union,
+      racdif1x-racdif4x).

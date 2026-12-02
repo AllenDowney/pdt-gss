@@ -537,6 +537,32 @@ def slice_group(spec, names):
 # The id stays slice-snake-case: PublicDataToolkit's eval keys for this set refer to it (build/slice.yaml).
 
 
+DATASET_YAML = yaml.safe_load((ROOT / "dataset.yaml").read_text())
+
+
+def add_role(record, spec):
+    """role (STANDARD.md §4.1). By rule: identifier for the release's key, weight for the design's
+    weights, design for its strata and PSU (dataset.yaml). Then the reviewed lists in
+    build/slice.yaml (roles, with reasons in roles_by). Otherwise answer, when gssrdoc or the
+    codebook gives question text. The schema has no provenance entry for role, so the reasons
+    stay in build/slice.yaml."""
+    design = DATASET_YAML.get("design") or {}
+    rel = next(r for r in DATASET_YAML["releases"] if r["id"] == record["release"])
+    weights = {w if isinstance(w, str) else w["name"] for w in design.get("weights") or []}
+    hand = {v: role for role, names in (spec.get("roles") or {}).items() for v in names}
+    name = record["name"]
+    if name in (rel.get("key") or []):
+        record["role"] = "identifier"
+    elif name in weights:
+        record["role"] = "weight"
+    elif name in {design.get("strata"), design.get("psu")}:
+        record["role"] = "design"
+    elif name in hand:
+        record["role"] = hand[name]
+    elif record.get("questions"):
+        record["role"] = "answer"
+
+
 def main():
     spec = load_yaml("slice.yaml")
     slice_names = [n for group in spec["variables"].values() for n in group]
@@ -582,6 +608,11 @@ def main():
     # the Stata file for the few gssrdoc lacks), so one signature per name.
     signatures = scale_signatures([r for records, *_ in by_release.values() for r in records], per_release=False)
     write_jsonl(META / "derived" / "scale_signature.jsonl", signatures)
+
+    # role (STANDARD.md §4.1), before the code lists fold the records.
+    for records, *_ in by_release.values():
+        for r in records:
+            add_role(r, spec)
 
     # Rule gss_shared_code_lists (STANDARD.md §4.5): store each long list of valid codes
     # once, after the signatures, which read every record's full values.

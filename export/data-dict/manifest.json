@@ -1,7 +1,7 @@
 {
- "pdt_version": "0.6.0",
+ "pdt_version": "0.6.1",
  "inputs_sha256": "31b6a6700941be5b084a5a9f46a5a5af9bcaf82c29a742c8e05ba44a64c9f3fd",
- "generator_sha256": "00e1b460f804366f5a143649f41dc252c47d20351d5ff8d08f040bb7899bcb3d",
+ "generator_sha256": "b5caed136e13bb034e2ddf43a8474b5603b0036175f4db6efbace0a9c55c8ffc",
  "dataset": "gss",
  "spec": "0.1.0",
  "files": [

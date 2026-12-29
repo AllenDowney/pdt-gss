@@ -1,7 +1,7 @@
 {
  "pdt_version": "0.6.1",
- "inputs_sha256": "31b6a6700941be5b084a5a9f46a5a5af9bcaf82c29a742c8e05ba44a64c9f3fd",
- "generator_sha256": "b5caed136e13bb034e2ddf43a8474b5603b0036175f4db6efbace0a9c55c8ffc",
+ "inputs_sha256": "f19a51e32b4371a71c742007c33dce53e1fe1e588f2fcf766f9961809c220abb",
+ "generator_sha256": "c806fd9d9d17078628519b16ef9cb819c2d2de97024f2b263dd0f0d4dc44b68b",
  "dataset": "gss",
  "spec": "0.1.0",
  "files": [
@@ -19,7 +19,7 @@
    "missing_codes": 26786,
    "untyped": 621,
    "corrections": 4,
-   "groups": 654,
+   "groups": 847,
    "links": 6974,
    "derived": 1341
   },
@@ -32,7 +32,7 @@
    "missing_codes": 26796,
    "untyped": 621,
    "corrections": 4,
-   "groups": 654,
+   "groups": 847,
    "links": 6974,
    "derived": 1341
   }

@@ -503,6 +503,74 @@ def subject_groups(gdoc):
     return groups
 
 
+def module_groups(gdoc):
+    """gssrdoc's modules (from GSS Data Explorer) as groups of kind `module` (STANDARD.md §5.1).
+    Records also carry them in extensions.gss.modules."""
+    members = collections.defaultdict(list)
+    for name, entry in gdoc.items():
+        seen = set()
+        for row in json.loads(entry["module_df_json"] or "[]"):
+            for module in row.values():
+                if module not in seen:  # gssrdoc lists some modules twice for one variable
+                    seen.add(module)
+                    members[module].append(name)
+    groups, ids = [], set()
+    for module in sorted(members):
+        slug = re.sub(r"[^a-z0-9]+", "-", module.lower()).strip("-")
+        gid = f"module-{slug}"
+        assert gid not in ids, f"two modules give the id {gid}"
+        ids.add(gid)
+        groups.append({
+            "id": gid, "kind": "module", "label": module,
+            "members": [{"name": n} for n in members[module]], "ordered": False,
+            "origin": {"origin": "upstream_package", "source": GSSRDOC,
+                       "note": "A GSS Data Explorer module, as gssrdoc records it."}})
+    return groups
+
+
+VARIANT_SUFFIXES = ("nv", "v", "g", "x", "y", "z")
+# Pairs the name rule would join that aren't versions of one item: their labels and questions differ.
+NOT_VARIANTS = {"lawyerg": "a different question (Convenience) from lawyer (Hired a lawyer)",
+                "promotng": "a different question (Procedures for promotion) from promotn "
+                            "(Importance of advancement in a job)"}
+
+
+def variants_groups(names):
+    """Variants by rule: a base name and the names that add a version suffix to it
+    (bible, biblenv, biblev, bibley), when both exist in the release."""
+    names = set(names)
+
+    def base(n):
+        while n not in NOT_VARIANTS:
+            for s in VARIANT_SUFFIXES:
+                if n.endswith(s) and len(n) - len(s) >= 3 and n[:-len(s)] in names:
+                    n = n[:-len(s)]
+                    break
+            else:
+                return n
+        return n
+
+    members = collections.defaultdict(list)
+    for n in sorted(names):
+        members[base(n)].append(n)
+    groups = []
+    for b, ms in sorted(members.items()):
+        if len(ms) < 2:
+            continue
+        ms = [b] + [m for m in ms if m != b]
+        groups.append({
+            "id": f"variants-{b}", "kind": "variants", "label": f"Versions of {b}",
+            "members": [{"name": n} for n in ms], "ordered": False,
+            "origin": {"origin": "rule", "rule": "variants_from_name_suffix", "rule_version": RULE_VERSION,
+                       "note": "A base name and the names that add a version suffix to it "
+                               f"({', '.join(VARIANT_SUFFIXES)}), applied repeatedly (uswarynv: uswary, "
+                               "uswar), when both names exist. GSS versions are wordings or answer formats "
+                               "given to parts of the sample (-v, -nv: with and without volunteered "
+                               "answers; -y, -z: split-ballot wordings; -g: the web grid); a member can "
+                               f"differ in label or answers. Excluded by hand: {', '.join(sorted(NOT_VARIANTS))}."}})
+    return groups
+
+
 def battery_groups(gdoc):
     """Batteries by rule: variables whose cleaned question text has the same stem."""
     by_stem = collections.defaultdict(list)
@@ -604,7 +672,9 @@ def main():
     known = {r["name"] for recs, *_ in by_release.values() for r in recs}
     batteries = [g for g in battery_groups(gdoc) if all(m["name"] in known for m in g["members"])]
     subjects = subject_groups({n: e for n, e in gdoc.items() if n in known})
-    write_jsonl(META / "groups.jsonl", batteries + subjects + [slice_group(spec, slice_names)])
+    modules = module_groups({n: e for n, e in gdoc.items() if n in known})
+    variants = variants_groups(known)
+    write_jsonl(META / "groups.jsonl", batteries + subjects + modules + variants + [slice_group(spec, slice_names)])
     old = META / "annotations" / "gssrdoc_subjects.jsonl"
     if old.exists():
         old.unlink()  # subjects were annotations before STANDARD.md §5.1 made them groups
@@ -630,9 +700,10 @@ def main():
     elif (META / "code_lists.jsonl").exists():
         (META / "code_lists.jsonl").unlink()
 
-    write_report(releases, by_release, batteries, subjects, signatures, slice_names, code_lists)
+    write_report(releases, by_release, batteries, subjects, signatures, slice_names, code_lists,
+                 modules, variants)
     print(f"{', '.join(f'{r}: {len(v[0])}' for r, v in by_release.items())} variables; {len(batteries)} batteries, "
-          f"{len(subjects)} subject groups, {len(signatures)} scale signatures; see build/report.md")
+          f"{len(subjects)} subject groups, {len(modules)} modules, {len(variants)} variants groups, {len(signatures)} scale signatures; see build/report.md")
 
 
 SHARED_LIST_RULE, SHARED_LIST_VERSION = "gss_shared_code_lists", "0.1"
@@ -726,7 +797,8 @@ def section(title, items, empty="None."):
     return lines + [""]
 
 
-def write_report(releases, by_release, batteries, subjects, signatures, slice_names, code_lists=()):
+def write_report(releases, by_release, batteries, subjects, signatures, slice_names, code_lists=(),
+                 modules=(), variants=()):
     sizes = collections.Counter(len(g["members"]) for g in batteries)
     lines = [
         f"# Build report: GSS, releases {', '.join(by_release)}",
@@ -740,6 +812,8 @@ def write_report(releases, by_release, batteries, subjects, signatures, slice_na
         f"- Batteries by rule: {len(batteries)} "
         f"(members: {', '.join(f'{k}: {n}' for k, n in sorted(sizes.items()))})",
         f"- Subject groups from gssrdoc: {len(subjects)}",
+        f"- Module groups from gssrdoc: {len(modules)} ({sum(len(g['members']) for g in modules)} memberships)",
+        f"- Variants groups by rule: {len(variants)} ({sum(len(g['members']) for g in variants)} variables)",
         f"- Scale signatures: {len(signatures)}",
         f"- The snake_case slice: {len(slice_names)} variables, group `slice-snake-case`",
         "",

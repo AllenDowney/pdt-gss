@@ -6,6 +6,8 @@ Documentation: gssrdoc 0.9 (Release 3). Release 7224r3a is documented by 7224r3'
 
 - Batteries by rule: 485 (members: 2: 73, 3: 104, 4: 64, 5: 55, 6: 46, 7: 31, 8: 17, 9: 14, 10: 16, 11: 9, 12: 5, 13: 8, 14: 3, 15: 13, 16: 5, 17: 2, 18: 4, 20: 2, 21: 2, 22: 1, 23: 1, 24: 1, 25: 3, 26: 2, 27: 1, 30: 1, 54: 1, 84: 1)
 - Subject groups from gssrdoc: 168
+- Module groups from gssrdoc: 97 (6303 memberships)
+- Variants groups by rule: 96 (236 variables)
 - Scale signatures: 1341
 - The snake_case slice: 50 variables, group `slice-snake-case`
 
